@@ -1,0 +1,1259 @@
+Ticket_ID,Created_Date,Resolved_Date,Ticket_Type,Priority,Technician,Status,SLA_Hours,Completion_Hours,SLA_Met,Escalated
+TKT-10316,2026-03-18 13:11:00,2026-03-18 14:53:36,Software,High,Cameron Moore,Closed,8,1.71,Yes,No
+TKT-11116,2026-02-01 01:18:00,2026-02-01 21:46:12,Hardware,High,Morgan Davis,Resolved,8,20.47,No,No
+TKT-10961,2026-01-13 14:00:00,2026-01-14 01:07:48,Hardware,Critical,Morgan Davis,Closed,4,11.13,No,No
+TKT-11066,2026-02-05 11:32:00,2026-02-05 21:29:00,Software,Medium,Cameron Moore,Resolved,24,9.95,Yes,No
+TKT-10324,2026-03-16 00:01:00,2026-03-16 02:01:00,Software,Medium,Morgan Davis,Resolved,24,2.0,Yes,No
+TKT-11170,2026-04-10 16:47:00,2026-04-10 20:10:24,Account Access,High,Morgan Davis,Resolved,8,3.39,Yes,No
+TKT-10851,2026-03-29 22:54:00,2026-03-30 01:36:36,Email,Low,Riley Johnson,Escalated,48,2.71,Yes,Yes
+TKT-11217,2026-03-20 09:48:00,2026-03-21 04:16:48,Software,Medium,Morgan Davis,Resolved,24,18.48,Yes,No
+TKT-10530,2026-05-03 14:49:00,2026-05-03 17:16:36,Email,Medium,Jordan Lee,Resolved,24,2.46,Yes,No
+TKT-10181,2026-03-20 23:32:00,2026-03-21 01:05:36,VPN,Medium,Jordan Lee,Closed,24,1.56,Yes,No
+TKT-10475,2026-03-13 19:46:00,2026-03-14 01:59:12,Account Access,Medium,Cameron Moore,Resolved,24,6.22,Yes,No
+TKT-10794,2026-02-01 10:51:00,2026-02-01 22:16:12,VPN,Medium,Parker Thomas,Closed,24,11.42,Yes,No
+TKT-10118,2026-06-03 17:01:00,2026-06-04 16:13:36,Software,Low,Morgan Davis,Resolved,48,23.21,Yes,No
+TKT-10185,2026-05-09 03:44:00,2026-05-09 13:12:48,VPN,Low,Morgan Davis,Escalated,48,9.48,Yes,Yes
+TKT-10834,2026-03-13 17:15:00,2026-03-14 13:54:00,Hardware,Medium,Morgan Davis,Resolved,24,20.65,Yes,No
+TKT-11249,2026-02-21 12:06:00,2026-02-22 20:55:12,Hardware,High,Casey Brown,Resolved,8,32.82,No,No
+TKT-10483,2026-01-31 12:44:00,2026-01-31 17:35:00,Hardware,Medium,Riley Johnson,Resolved,24,4.85,Yes,No
+TKT-10382,2026-03-20 17:33:00,2026-03-21 04:44:24,Email,Medium,Jordan Lee,Resolved,24,11.19,Yes,No
+TKT-10540,2026-01-05 08:41:00,2026-01-05 14:06:12,Email,Critical,Riley Johnson,Resolved,4,5.42,No,No
+TKT-10114,2026-01-29 09:17:00,2026-01-29 16:33:12,Network,High,Casey Brown,Closed,8,7.27,Yes,No
+TKT-11083,2026-02-09 23:31:00,2026-02-10 13:24:24,Hardware,Medium,Jordan Lee,Resolved,24,13.89,Yes,No
+TKT-11230,2026-03-24 20:31:00,2026-03-25 05:48:24,Network,Medium,Parker Thomas,Resolved,24,9.29,Yes,No
+TKT-10157,2026-01-19 23:34:00,2026-01-20 04:57:24,Network,Medium,Morgan Davis,Resolved,24,5.39,Yes,No
+TKT-10596,2026-05-06 04:59:00,2026-05-06 13:14:36,Account Access,Critical,Cameron Moore,Resolved,4,8.26,No,No
+TKT-10590,2026-06-05 18:44:00,2026-06-05 23:35:36,Network,Low,Parker Thomas,Resolved,48,4.86,Yes,No
+TKT-10747,2026-03-12 01:06:00,2026-03-12 04:18:00,Email,Medium,Riley Johnson,Resolved,24,3.2,Yes,No
+TKT-10406,2026-01-05 04:19:00,2026-01-05 08:33:24,Software,Medium,Taylor Smith,Resolved,24,4.24,Yes,No
+TKT-10072,2026-05-02 05:13:00,2026-05-02 19:04:36,Software,Low,Riley Johnson,Resolved,48,13.86,Yes,No
+TKT-10901,2026-05-22 10:36:00,2026-05-23 00:39:36,Network,Low,Taylor Smith,Closed,48,14.06,Yes,No
+TKT-10198,2026-01-17 14:19:00,2026-01-17 20:55:36,Network,High,Parker Thomas,Resolved,8,6.61,Yes,No
+TKT-10397,2026-01-05 16:55:00,2026-01-06 01:46:00,VPN,Medium,Riley Johnson,Resolved,24,8.85,Yes,No
+TKT-10609,2026-02-21 09:23:00,2026-02-21 19:08:00,Hardware,Medium,Jordan Lee,Resolved,24,9.75,Yes,No
+TKT-10718,2026-05-18 10:59:00,2026-05-18 15:58:24,Hardware,Medium,Taylor Smith,Resolved,24,4.99,Yes,No
+TKT-10545,2026-01-21 21:12:00,2026-01-22 12:06:00,Hardware,Low,Taylor Smith,Closed,48,14.9,Yes,No
+TKT-10708,2026-01-20 13:03:00,2026-01-20 18:43:12,VPN,Medium,Riley Johnson,Closed,24,5.67,Yes,No
+TKT-11246,2026-04-08 09:49:00,2026-04-09 11:19:00,Network,Medium,Cameron Moore,Resolved,24,25.5,No,No
+TKT-10784,2026-01-13 19:15:00,2026-01-14 01:37:48,Email,Medium,,Resolved,24,6.38,Yes,No
+TKT-11016,2026-05-03 21:57:00,2026-05-04 03:03:00,Email,High,Riley Johnson,Closed,8,5.1,Yes,No
+TKT-10619,2026-02-27 19:10:00,2026-02-27 23:14:48,Email,Medium,Taylor Smith,Resolved,24,4.08,Yes,No
+TKT-10330,2026-01-17 01:51:00,2026-01-17 09:45:00,Network,High,Parker Thomas,Resolved,8,7.9,Yes,No
+TKT-10692,2026-05-27 15:17:00,2026-05-30 03:47:36,Hardware,Medium,Jordan Lee,Resolved,24,60.51,No,No
+TKT-10180,2026-06-09 10:10:00,2026-06-10 21:20:48,Hardware,Medium,Riley Johnson,Escalated,24,35.18,No,Yes
+TKT-11124,2026-02-26 19:17:00,2026-02-26 23:50:36,Account Access,High,Avery Wilson,Resolved,8,4.56,Yes,No
+TKT-10105,2026-05-17 23:29:00,2026-05-18 07:05:36,Account Access,Low,Riley Johnson,Closed,48,7.61,Yes,No
+TKT-10334,2026-03-02 04:42:00,2026-03-02 17:03:00,Hardware,High,Cameron Moore,Resolved,8,12.35,No,No
+TKT-10562,2026-03-03 09:22:00,2026-03-03 18:06:24,Account Access,Medium,Taylor Smith,Closed,24,8.74,Yes,No
+TKT-10183,2026-05-27 10:21:00,2026-05-27 15:01:12,Software,Medium,Parker Thomas,Resolved,24,4.67,Yes,No
+TKT-11190,2026-03-12 20:50:00,2026-03-13 08:03:48,VPN,Medium,Parker Thomas,Resolved,24,11.23,Yes,No
+TKT-10781,2026-03-21 17:52:00,2026-03-21 22:49:00,Email,High,Taylor Smith,Closed,8,4.95,Yes,No
+TKT-10254,2026-03-31 04:28:00,2026-03-31 08:07:00,Network,Medium,Riley Johnson,Resolved,24,3.65,Yes,No
+TKT-11186,2026-03-17 11:35:00,2026-03-17 18:33:48,Email,Low,Casey Brown,Closed,48,6.98,Yes,No
+TKT-10270,2026-02-21 09:30:00,2026-02-21 15:01:12,Network,High,Morgan Davis,Resolved,8,5.52,Yes,No
+TKT-10830,2026-04-08 03:27:00,2026-04-08 11:18:36,VPN,High,Morgan Davis,Resolved,8,7.86,Yes,No
+TKT-10891,2026-05-12 12:46:00,2026-05-13 03:29:12,Hardware,Medium,Cameron Moore,Resolved,24,14.72,Yes,No
+TKT-10513,2026-06-25 01:34:00,2026-06-25 06:43:00,Software,High,Jordan Lee,Resolved,8,5.15,Yes,No
+TKT-10167,2026-03-04 05:35:00,2026-03-04 21:42:48,Software,Medium,Avery Wilson,Resolved,24,16.13,Yes,No
+TKT-10203,2026-06-22 22:30:00,2026-06-24 04:22:48,Hardware,Critical,Morgan Davis,Closed,4,29.88,No,No
+TKT-10213,2026-05-11 06:36:00,2026-05-11 11:42:00,Software,High,Avery Wilson,Resolved,8,5.1,Yes,No
+TKT-10384,2026-01-15 20:52:00,2026-01-16 04:40:00,Software,Medium,Cameron Moore,Resolved,24,7.8,Yes,No
+TKT-10637,2026-01-13 01:36:00,2026-01-13 08:01:12,Network,Medium,Casey Brown,Resolved,24,6.42,Yes,No
+TKT-10346,2026-06-07 20:14:00,2026-06-08 10:45:12,VPN,Medium,Riley Johnson,Resolved,24,14.52,Yes,No
+TKT-10864,2026-05-29 21:45:00,2026-05-30 16:43:12,Software,Low,Cameron Moore,Resolved,48,18.97,Yes,No
+TKT-10248,2026-04-23 05:52:00,2026-04-23 11:32:48,Network,Medium,Riley Johnson,Escalated,24,5.68,Yes,Yes
+TKT-11141,2026-05-11 19:12:00,2026-05-12 10:33:36,Hardware,High,Taylor Smith,Resolved,8,15.36,No,No
+TKT-11224,2026-05-02 08:53:00,2026-05-03 04:44:00,Hardware,Medium,Casey Brown,Escalated,24,19.85,Yes,Yes
+TKT-10652,2026-01-21 17:35:00,2026-01-21 22:24:48,VPN,Critical,Taylor Smith,Resolved,4,4.83,No,No
+TKT-10693,2026-03-10 11:16:00,2026-03-10 14:21:24,Account Access,High,Cameron Moore,Closed,8,3.09,Yes,No
+TKT-10319,2026-01-18 22:22:00,2026-01-19 17:39:24,Network,Low,Riley Johnson,Escalated,48,19.29,Yes,Yes
+TKT-11215,2026-06-30 07:09:00,2026-07-01 00:18:36,Network,Medium,Morgan Davis,Closed,24,17.16,Yes,No
+TKT-11152,2026-04-30 00:03:00,2026-04-30 01:23:24,Software,Medium,Parker Thomas,Escalated,24,1.34,Yes,Yes
+TKT-10817,2026-05-23 00:08:00,2026-05-23 10:30:48,Hardware,Low,Avery Wilson,Resolved,48,10.38,Yes,No
+TKT-10499,2026-05-10 00:32:00,2026-05-10 10:00:12,Hardware,Medium,Casey Brown,Resolved,24,9.47,Yes,No
+TKT-10477,2026-03-18 10:56:00,2026-03-19 02:34:24,VPN,Medium,Avery Wilson,Escalated,24,15.64,Yes,Yes
+TKT-10862,2026-05-05 18:48:00,2026-05-06 08:05:24,Hardware,Medium,Casey Brown,Closed,24,13.29,Yes,No
+TKT-11212,2026-06-06 02:21:00,2026-06-06 06:59:24,Network,Low,Riley Johnson,Resolved,48,4.64,Yes,No
+TKT-10921,2026-04-11 11:08:00,2026-04-11 19:57:12,Email,Low,Casey Brown,Resolved,48,8.82,Yes,No
+TKT-10702,2026-01-08 03:43:00,2026-01-08 06:28:00,Email,Medium,Avery Wilson,Resolved,24,2.75,Yes,No
+TKT-10974,2026-04-07 07:06:00,2026-04-07 10:08:24,VPN,Medium,Parker Thomas,Resolved,24,3.04,Yes,No
+TKT-10983,2026-02-16 07:23:00,2026-02-16 16:56:00,Network,Low,Cameron Moore,Resolved,48,9.55,Yes,No
+TKT-10003,2026-04-02 22:52:00,2026-04-03 01:44:12,Account Access,Medium,Morgan Davis,Resolved,24,2.87,Yes,No
+TKT-11081,2026-02-07 18:52:00,2026-02-08 05:06:24,Hardware,High,Avery Wilson,Resolved,8,10.24,No,No
+TKT-11179,2026-04-06 14:02:00,2026-04-07 02:08:36,Network,Medium,Morgan Davis,Resolved,24,12.11,Yes,No
+TKT-10363,2026-01-28 16:24:00,2026-01-29 08:58:12,Network,Low,Taylor Smith,Resolved,48,16.57,Yes,No
+TKT-10019,2026-01-12 11:03:00,2026-01-12 15:46:12,Account Access,Medium,Morgan Davis,Resolved,24,4.72,Yes,No
+TKT-11072,2026-04-24 17:13:00,2026-04-24 17:54:24,Account Access,Medium,Riley Johnson,Resolved,24,0.69,Yes,No
+TKT-10578,2026-01-17 01:57:00,2026-01-17 16:18:36,Network,Medium,Avery Wilson,Resolved,24,14.36,Yes,No
+TKT-10721,2026-05-22 14:41:00,2026-05-22 18:06:48,Network,Medium,Parker Thomas,Resolved,24,3.43,Yes,No
+TKT-10838,2026-03-03 02:28:00,2026-03-03 16:56:12,Hardware,Medium,Parker Thomas,Resolved,24,14.47,Yes,No
+TKT-10793,2026-02-13 00:36:00,2026-02-13 18:05:24,Software,High,Avery Wilson,Closed,8,17.49,No,No
+TKT-10779,2026-02-03 04:15:00,2026-02-03 10:52:48,,High,Avery Wilson,Resolved,8,6.63,Yes,No
+TKT-10155,2026-01-28 04:20:00,2026-01-28 17:49:24,Hardware,Low,Avery Wilson,Resolved,48,13.49,Yes,No
+TKT-10022,2026-02-15 08:20:00,2026-02-17 17:11:00,Hardware,Low,Cameron Moore,Resolved,48,56.85,No,No
+TKT-10592,2026-05-28 00:07:00,2026-05-28 13:02:48,Hardware,Low,Jordan Lee,Resolved,48,12.93,Yes,No
+TKT-10732,2026-06-09 07:28:00,2026-06-09 15:41:12,Network,Medium,Casey Brown,Resolved,24,8.22,Yes,No
+TKT-10078,2026-06-25 07:55:00,2026-06-25 11:16:36,Account Access,High,Taylor Smith,Resolved,8,3.36,Yes,No
+TKT-10533,2026-06-15 05:52:00,2026-06-15 10:47:12,Email,Critical,Taylor Smith,Escalated,4,4.92,No,Yes
+TKT-10150,2026-04-25 09:11:00,2026-04-25 12:35:36,Account Access,Medium,Riley Johnson,Resolved,24,3.41,Yes,No
+TKT-10599,2026-03-02 21:55:00,2026-03-03 17:36:24,Network,Medium,Taylor Smith,Resolved,24,19.69,Yes,No
+TKT-10584,2026-02-19 03:53:00,2026-02-19 07:50:36,VPN,Medium,Riley Johnson,Resolved,24,3.96,Yes,No
+TKT-11048,2026-02-02 15:40:00,2026-02-03 03:52:36,Email,Low,Riley Johnson,Resolved,48,12.21,Yes,No
+TKT-10559,2026-02-18 23:11:00,2026-02-19 02:09:48,Account Access,Critical,Parker Thomas,Resolved,4,2.98,Yes,No
+TKT-10109,2026-07-01 03:25:00,2026-07-01 10:10:36,Network,Low,Taylor Smith,Resolved,48,6.76,Yes,No
+TKT-10178,2026-03-17 09:06:00,2026-03-17 15:27:36,Software,Critical,Parker Thomas,Closed,4,6.36,No,No
+TKT-10594,2026-06-24 22:51:00,2026-06-25 20:17:24,Network,Medium,Casey Brown,Resolved,24,21.44,Yes,No
+TKT-10350,2026-05-19 01:42:00,2026-05-19 14:25:12,Network,Medium,Casey Brown,Resolved,24,12.72,Yes,No
+TKT-10866,2026-05-22 18:24:00,2026-05-23 13:10:12,Network,Medium,Jordan Lee,Resolved,24,18.77,Yes,No
+TKT-10315,2026-03-10 17:46:00,2026-03-12 17:16:36,Network,Medium,Riley Johnson,Resolved,24,47.51,No,No
+TKT-10277,2026-05-10 02:56:00,2026-05-10 04:41:36,Account Access,High,Jordan Lee,Resolved,8,1.76,Yes,No
+TKT-10569,2026-04-09 23:18:00,2026-04-10 12:49:12,Account Access,Medium,Riley Johnson,Resolved,24,13.52,Yes,No
+TKT-10175,2026-05-16 08:07:00,2026-05-17 01:40:00,Hardware,Medium,Avery Wilson,Resolved,24,17.55,Yes,No
+TKT-10354,2026-05-30 14:31:00,2026-05-31 00:57:24,Software,Medium,Morgan Davis,Resolved,24,10.44,Yes,No
+TKT-10147,2026-04-06 00:10:00,2026-04-06 00:53:48,Account Access,Critical,Jordan Lee,Resolved,4,0.73,Yes,No
+TKT-10950,2026-03-07 04:36:00,2026-03-07 05:19:12,Account Access,High,Cameron Moore,Resolved,8,0.72,Yes,No
+TKT-10886,2026-05-01 18:20:00,2026-05-02 23:41:00,Hardware,Low,Jordan Lee,Closed,48,29.35,Yes,No
+TKT-10439,2026-05-04 10:46:00,2026-05-04 18:00:24,Network,Critical,Riley Johnson,Resolved,4,7.24,No,No
+TKT-10951,2026-05-15 03:54:00,2026-05-15 04:56:24,Account Access,High,Avery Wilson,Resolved,8,1.04,Yes,No
+TKT-10918,2026-01-22 09:55:00,2026-01-22 16:56:12,Network,Medium,Parker Thomas,Closed,24,7.02,Yes,No
+TKT-10642,2026-01-04 23:17:00,2026-01-05 05:15:48,Software,Medium,Morgan Davis,Escalated,24,5.98,Yes,Yes
+TKT-10756,2026-05-25 16:29:00,2026-05-26 02:53:00,Network,High,Riley Johnson,Resolved,8,10.4,No,No
+TKT-10484,2026-02-27 23:09:00,2026-02-28 01:03:00,Account Access,Low,Parker Thomas,Closed,48,1.9,Yes,No
+TKT-10500,2026-03-28 10:59:00,2026-03-28 17:14:00,Software,Medium,Parker Thomas,Resolved,24,6.25,Yes,No
+TKT-11019,2026-02-04 15:27:00,2026-02-04 20:13:48,Account Access,Low,Morgan Davis,Closed,48,4.78,Yes,No
+TKT-10379,2026-04-03 18:41:00,2026-04-03 21:08:00,Email,High,Avery Wilson,Closed,8,2.45,Yes,No
+TKT-10898,2026-06-03 09:31:00,2026-06-03 12:29:12,Account Access,Medium,Parker Thomas,Resolved,24,2.97,Yes,No
+TKT-10920,2026-05-12 11:51:00,2026-05-12 14:14:24,Software,Medium,Cameron Moore,Closed,24,2.39,Yes,No
+TKT-11169,2026-06-29 13:30:00,2026-06-29 17:13:48,Account Access,High,Casey Brown,Resolved,8,3.73,Yes,No
+TKT-11234,2026-02-14 23:31:00,2026-02-15 16:54:24,Hardware,Medium,Taylor Smith,Resolved,24,17.39,Yes,No
+TKT-10274,2026-06-22 00:55:00,2026-06-22 03:39:24,Account Access,High,Jordan Lee,Resolved,8,2.74,Yes,No
+TKT-10554,2026-06-29 13:07:00,2026-06-29 14:16:36,Software,High,Casey Brown,Resolved,8,1.16,Yes,No
+TKT-10480,2026-05-11 14:03:00,2026-05-11 17:50:24,Account Access,Low,Riley Johnson,Resolved,48,3.79,Yes,No
+TKT-10135,2026-02-05 21:34:00,2026-02-06 00:08:48,Account Access,Low,Casey Brown,Resolved,48,2.58,Yes,No
+TKT-10606,2026-05-28 10:10:00,2026-05-28 11:58:00,Network,High,Riley Johnson,Resolved,8,1.8,Yes,No
+TKT-10088,2026-01-26 06:40:00,2026-01-26 10:50:48,Network,Medium,Avery Wilson,Resolved,24,4.18,Yes,No
+TKT-10222,2026-03-07 05:06:00,2026-03-07 09:01:12,VPN,Medium,Avery Wilson,Closed,24,3.92,Yes,No
+TKT-11113,2026-01-14 15:58:00,2026-01-14 19:48:24,Network,High,Jordan Lee,Closed,8,3.84,Yes,No
+TKT-10713,2026-03-08 02:24:00,2026-03-08 03:04:12,Account Access,Medium,Avery Wilson,Resolved,24,0.67,Yes,No
+TKT-10194,2026-04-02 11:58:00,2026-04-03 06:10:00,Network,Medium,Avery Wilson,Resolved,24,18.2,Yes,No
+TKT-10201,2026-06-20 16:30:00,2026-06-20 23:07:12,Network,Medium,Avery Wilson,Resolved,24,6.62,Yes,No
+TKT-10792,2026-04-24 21:51:00,2026-04-25 01:02:24,Account Access,Medium,Morgan Davis,Resolved,24,3.19,Yes,No
+TKT-10296,2026-03-20 16:59:00,2026-03-21 06:23:36,Software,Low,Parker Thomas,Resolved,48,13.41,Yes,No
+TKT-10572,2026-03-24 20:34:00,2026-03-25 13:16:36,VPN,Low,Taylor Smith,Resolved,48,16.71,Yes,No
+TKT-10361,2026-01-06 23:55:00,2026-01-07 17:56:12,Hardware,High,Parker Thomas,Resolved,8,18.02,No,No
+TKT-10377,2026-05-26 02:03:00,2026-05-26 05:51:36,Email,Medium,Taylor Smith,Resolved,24,3.81,Yes,No
+TKT-11161,2026-03-13 11:48:00,2026-03-14 02:15:36,Hardware,Medium,Casey Brown,Escalated,24,14.46,Yes,Yes
+TKT-10048,2026-05-13 10:22:00,2026-05-13 14:59:48,Software,Medium,Morgan Davis,Resolved,24,4.63,Yes,No
+TKT-11007,2026-02-09 22:43:00,2026-02-10 07:45:24,Hardware,Low,Casey Brown,Resolved,48,9.04,Yes,No
+TKT-11121,2026-06-05 09:46:00,2026-06-05 15:50:48,Account Access,Low,Cameron Moore,Escalated,48,6.08,Yes,Yes
+TKT-10040,2026-06-15 15:22:00,2026-06-16 01:37:36,Account Access,High,Jordan Lee,Escalated,8,10.26,No,Yes
+TKT-10425,2026-05-14 19:27:00,2026-05-15 00:46:12,Email,High,Taylor Smith,Resolved,8,5.32,Yes,No
+TKT-10780,2026-06-22 22:26:00,2026-06-23 14:12:48,Software,Medium,Riley Johnson,Resolved,24,15.78,Yes,No
+TKT-11219,2026-01-17 17:44:00,2026-01-17 22:47:00,VPN,Low,Avery Wilson,Resolved,48,5.05,Yes,No
+TKT-10836,2026-06-08 20:35:00,2026-06-09 22:11:00,Hardware,Medium,Avery Wilson,Resolved,24,25.6,No,No
+TKT-11166,2026-02-18 19:56:00,2026-02-19 16:38:00,Hardware,Critical,Casey Brown,Escalated,4,20.7,No,Yes
+TKT-10224,2026-04-17 20:11:00,2026-04-18 10:32:36,Software,Medium,Parker Thomas,Closed,24,14.36,Yes,No
+TKT-11058,2026-04-22 15:01:00,2026-04-22 22:12:24,Email,Medium,Avery Wilson,Resolved,24,7.19,Yes,No
+TKT-10202,2026-02-05 01:35:00,2026-02-06 01:09:12,Network,Medium,Morgan Davis,Resolved,24,23.57,Yes,No
+TKT-11053,2026-01-07 09:02:00,2026-01-07 13:22:24,Account Access,High,Avery Wilson,Closed,8,4.34,Yes,No
+TKT-10474,2026-05-11 19:47:00,2026-05-12 12:41:36,Network,Low,Jordan Lee,Resolved,48,16.91,Yes,No
+TKT-10253,2026-03-06 18:27:00,2026-03-07 00:01:48,Account Access,High,Jordan Lee,Closed,8,5.58,Yes,No
+TKT-10420,2026-01-16 03:57:00,2026-01-18 01:45:00,Hardware,Low,Morgan Davis,Resolved,48,45.8,Yes,No
+TKT-11167,2026-03-14 22:53:00,2026-03-15 08:13:24,Software,Low,Morgan Davis,Resolved,48,9.34,Yes,No
+TKT-11011,2026-02-27 20:44:00,2026-02-28 14:01:24,Network,Medium,Avery Wilson,Resolved,24,17.29,Yes,No
+TKT-10102,2026-07-01 05:37:00,2026-07-01 08:42:24,Email,Medium,Morgan Davis,Resolved,24,3.09,Yes,No
+TKT-10186,2026-05-29 23:00:00,2026-05-30 02:16:12,Email,Medium,Riley Johnson,Resolved,24,3.27,Yes,No
+TKT-10750,2026-03-07 19:37:00,2026-03-08 01:16:36,Email,Critical,Parker Thomas,Resolved,4,5.66,no,No
+TKT-10602,2026-05-12 20:47:00,2026-05-12 23:37:24,,High,Taylor Smith,Resolved,8,2.84,Yes,No
+TKT-11206,2026-02-25 08:52:00,2026-02-25 18:38:12,Software,High,Parker Thomas,Resolved,8,9.77,No,No
+TKT-10437,2026-04-17 21:51:00,2026-04-18 02:11:24,Email,Medium,Morgan Davis,Closed,24,4.34,Yes,No
+TKT-10342,2026-03-20 11:47:00,2026-03-21 00:30:48,Network,Medium,Jordan Lee,Closed,24,12.73,Yes,No
+TKT-10004,2026-03-14 08:14:00,2026-03-14 15:44:36,Network,Medium,Avery Wilson,Closed,24,7.51,Yes,No
+TKT-10099,2026-04-30 15:49:00,2026-04-30 23:02:48,Software,Medium,Morgan Davis,Closed,24,7.23,Yes,No
+TKT-10768,2026-01-06 13:43:00,2026-01-06 21:54:24,Software,Medium,Avery Wilson,Resolved,24,8.19,Yes,No
+TKT-10973,2026-04-19 08:56:00,2026-04-19 14:33:48,Account Access,Medium,Avery Wilson,Resolved,24,5.63,Yes,No
+TKT-10011,2026-05-29 13:38:00,2026-05-30 05:06:48,Software,Low,Taylor Smith,Resolved,48,15.48,Yes,No
+TKT-11091,2026-06-19 15:26:00,2026-06-19 16:21:12,Account Access,high,Cameron Moore,Resolved,8,0.92,Yes,No
+TKT-10433,2026-03-05 19:32:00,2026-03-06 03:38:36,Software,Low,Avery Wilson,Closed,48,8.11,Yes,No
+TKT-10954,2026-06-30 17:07:00,2026-07-01 03:45:24,Software,Low,Riley Johnson,Resolved,48,10.64,Yes,No
+TKT-10435,2026-04-05 02:59:00,2026-04-05 18:58:24,Email,Medium,Morgan Davis,Closed,24,15.99,Yes,No
+TKT-11056,2026-04-30 18:55:00,2026-05-01 03:50:12,VPN,Medium,Taylor Smith,Resolved,24,8.92,Yes,No
+TKT-10106,2026-01-27 01:45:00,2026-01-27 02:16:12,Email,High,Cameron Moore,Resolved,8,0.52,Yes,No
+TKT-10899,2026-01-15 03:10:00,2026-01-15 21:14:48,Software,Medium,Casey Brown,Resolved,24,18.08,Yes,No
+TKT-10249,2026-03-31 11:36:00,2026-03-31 14:57:36,Account Access,Critical,Parker Thomas,Closed,4,3.36,Yes,No
+TKT-10894,2026-04-03 06:36:00,2026-04-03 12:34:12,VPN,Medium,Riley Johnson,Escalated,24,5.97,Yes,Yes
+TKT-10431,2026-01-17 12:48:00,2026-01-18 03:22:12,Email,Low,Riley Johnson,Resolved,48,14.57,Yes,No
+TKT-11076,2026-05-11 12:29:00,2026-05-11 19:53:00,Software,High,Avery Wilson,Resolved,8,7.4,Yes,No
+TKT-11094,2026-01-11 09:29:00,2026-01-12 09:18:12,Network,Medium,Riley Johnson,Resolved,24,23.82,Yes,No
+TKT-10285,2026-06-17 17:05:00,2026-06-18 01:24:12,Software,Medium,Riley Johnson,Resolved,24,8.32,Yes,No
+TKT-10400,2026-02-11 08:00:00,2026-02-11 22:09:36,Software,Medium,Avery Wilson,Closed,24,14.16,Yes,No
+TKT-10846,2026-03-04 16:20:00,2026-03-05 11:35:36,Hardware,High,Taylor Smith,Resolved,8,19.26,No,No
+TKT-10468,2026-04-06 05:52:00,2026-04-06 09:30:24,Software,Medium,Avery Wilson,Resolved,24,3.64,Yes,No
+TKT-10176,2026-01-08 22:45:00,2026-01-09 00:06:00,Account Access,Medium,Casey Brown,Resolved,24,1.35,Yes,No
+TKT-10977,2026-04-09 23:27:00,2026-04-10 14:01:12,Network,Low,Taylor Smith,Resolved,48,14.57,Yes,No
+TKT-10903,2026-06-13 07:17:00,2026-06-13 19:24:12,Email,Medium,Morgan Davis,Resolved,24,12.12,Yes,No
+TKT-11047,2026-06-01 13:36:00,2026-06-02 06:13:48,Email,High,Cameron Moore,Escalated,8,16.63,No,Yes
+TKT-10381,2026-03-14 08:47:00,2026-03-14 14:14:36,Hardware,Medium,Jordan Lee,Closed,24,5.46,Yes,No
+TKT-10364,2026-03-20 12:01:00,2026-03-20 14:37:00,Email,Medium,Cameron Moore,Resolved,24,2.6,Yes,No
+TKT-10340,2026-04-04 07:23:00,2026-04-04 09:14:36,Network,Medium,Casey Brown,Resolved,24,1.86,Yes,No
+TKT-10230,2026-03-18 09:56:00,2026-03-18 17:08:36,Network,Medium,Jordan Lee,Resolved,24,7.21,Yes,No
+TKT-10025,2026-05-16 01:47:00,2026-05-16 07:35:00,Account Access,Medium,Avery Wilson,Closed,24,5.8,Yes,No
+TKT-11103,2026-05-02 04:16:00,2026-05-02 10:47:12,Email,High,Jordan Lee,Resolved,8,6.52,Yes,No
+TKT-10927,2026-06-16 16:44:00,2026-06-17 00:51:48,Email,Critical,Riley Johnson,Resolved,4,8.13,No,No
+TKT-10278,2026-02-05 18:05:00,2026-02-06 02:25:24,Software,High,Taylor Smith,Resolved,8,8.34,No,No
+TKT-10464,2026-03-10 07:28:00,2026-03-10 12:45:24,Network,Medium,Taylor Smith,Resolved,24,5.29,Yes,No
+TKT-10272,2026-02-12 18:07:00,2026-02-13 02:25:36,VPN,Medium,Cameron Moore,Closed,24,8.31,Yes,No
+TKT-10127,2026-01-09 19:05:00,2026-01-10 01:16:24,Hardware,High,Jordan Lee,Closed,8,6.19,Yes,No
+TKT-10170,2026-02-24 01:33:00,2026-02-24 09:38:24,Email,High,Cameron Moore,Resolved,8,8.09,No,No
+TKT-10394,2026-05-08 01:19:00,2026-05-08 04:36:24,Account Access,Medium,Jordan Lee,Resolved,24,3.29,Yes,No
+TKT-10044,2026-04-15 03:43:00,2026-04-15 19:17:12,Network,Medium,Morgan Davis,Resolved,24,15.57,Yes,No
+TKT-10219,2026-02-13 19:43:00,2026-02-13 23:25:00,Account Access,Medium,Taylor Smith,Resolved,24,3.7,Yes,No
+TKT-10823,2026-05-29 17:49:00,2026-05-30 01:38:12,VPN,High,Jordan Lee,Resolved,8,7.82,Yes,No
+TKT-10504,2026-06-11 16:31:00,2026-06-11 20:47:48,Network,High,Parker Thomas,Escalated,8,4.28,Yes,Yes
+TKT-10103,2026-05-22 15:21:00,2026-05-23 00:03:00,Network,High,Cameron Moore,Closed,8,8.7,No,No
+TKT-10893,2026-04-28 02:32:00,2026-04-28 11:03:12,Network,Medium,Cameron Moore,Closed,24,8.52,Yes,No
+TKT-10842,2026-05-18 16:15:00,2026-05-19 07:26:24,Network,Critical,Avery Wilson,Resolved,4,15.19,No,No
+TKT-10848,2026-01-16 09:29:00,2026-01-16 18:18:12,Network,medium,Avery Wilson,Resolved,24,8.82,Yes,No
+TKT-10365,2026-02-03 03:34:00,2026-02-03 07:26:48,Email,High,Avery Wilson,Closed,8,3.88,Yes,No
+TKT-10777,2026-01-14 10:48:00,2026-01-14 16:16:12,Account Access,Medium,Parker Thomas,Resolved,24,5.47,Yes,No
+TKT-10046,2026-01-03 05:47:00,2026-01-03 09:28:24,VPN,Low,Taylor Smith,Closed,48,3.69,Yes,No
+TKT-10953,2026-01-16 10:12:00,2026-01-16 16:18:36,Software,Medium,Casey Brown,Closed,24,6.11,Yes,No
+TKT-10935,2026-01-24 15:51:00,2026-01-24 21:02:24,Network,Medium,Jordan Lee,Closed,24,5.19,Yes,No
+TKT-10581,2026-05-11 16:53:00,2026-05-12 01:00:12,Hardware,Medium,Cameron Moore,Resolved,24,8.12,Yes,No
+TKT-10169,2026-01-25 19:02:00,2026-01-25 20:14:00,Account Access,High,Riley Johnson,Closed,8,1.2,Yes,No
+TKT-10344,2026-03-28 14:49:00,2026-03-29 00:13:00,Software,Low,Morgan Davis,Resolved,48,9.4,Yes,No
+TKT-10110,2026-04-24 23:58:00,2026-04-25 00:49:36,Email,Low,Casey Brown,Closed,48,0.86,Yes,No
+TKT-10098,2026-02-07 03:15:00,2026-02-07 21:37:12,Hardware,Medium,Jordan Lee,Resolved,24,18.37,yes,No
+TKT-10421,2026-03-25 01:21:00,2026-03-25 14:00:36,Network,Low,Jordan Lee,Resolved,48,12.66,Yes,No
+TKT-10165,2026-03-21 04:49:00,2026-03-21 08:36:24,Account Access,High,Jordan Lee,Resolved,8,3.79,Yes,No
+TKT-10156,2026-04-04 19:53:00,2026-04-05 00:51:12,Software,Medium,Riley Johnson,Resolved,24,4.97,Yes,No
+TKT-10896,2026-06-27 22:59:00,2026-06-28 06:28:24,VPN,Medium,Parker Thomas,Resolved,24,7.49,Yes,No
+TKT-10208,2026-03-03 09:39:00,2026-03-03 11:18:36,Account Access,High,Morgan Davis,Resolved,8,1.66,Yes,No
+TKT-10066,2026-03-02 23:13:00,2026-03-03 08:00:24,Network,Medium,Cameron Moore,Resolved,24,8.79,Yes,No
+TKT-10096,2026-06-17 03:01:00,2026-06-17 04:52:00,Account Access,High,Riley Johnson,Resolved,8,1.85,Yes,No
+TKT-10449,2026-01-15 02:30:00,2026-01-15 11:51:00,VPN,High,Taylor Smith,Resolved,8,9.35,No,No
+TKT-10085,2026-03-19 01:50:00,2026-03-19 05:52:24,Email,Low,Cameron Moore,Resolved,48,4.04,Yes,No
+TKT-10726,2026-05-21 09:00:00,2026-05-21 13:28:48,Software,Low,Riley Johnson,Closed,48,4.48,Yes,No
+TKT-10575,2026-05-06 21:18:00,2026-05-07 01:34:12,Email,Medium,Taylor Smith,Resolved,24,4.27,Yes,No
+TKT-10311,2026-06-02 02:07:00,2026-06-02 09:40:00,Account Access,High,Taylor Smith,Resolved,8,7.55,Yes,No
+TKT-10487,2026-05-05 03:14:00,2026-05-05 12:09:48,Network,Medium,Morgan Davis,Closed,24,8.93,Yes,No
+TKT-10885,2026-01-10 22:07:00,2026-01-11 03:59:48,Email,Low,Parker Thomas,Closed,48,5.88,Yes,No
+TKT-10458,2026-04-06 10:47:00,2026-04-06 13:26:00,Email,High,Parker Thomas,Closed,8,2.65,Yes,No
+TKT-10149,2026-01-28 18:24:00,2026-01-29 00:48:00,Email,Medium,Taylor Smith,Resolved,24,6.4,Yes,No
+TKT-11160,2026-03-29 18:31:00,2026-03-30 02:56:48,VPN,Medium,Casey Brown,Resolved,24,8.43,Yes,No
+TKT-11004,2026-04-28 19:20:00,2026-04-29 01:10:24,Software,Low,Morgan Davis,Closed,48,5.84,Yes,No
+TKT-10196,2026-06-02 09:29:00,2026-06-02 12:27:12,Account Access,Medium,Avery Wilson,Resolved,24,2.97,Yes,No
+TKT-10116,2026-03-05 19:07:00,2026-03-07 06:59:48,Network,Low,Taylor Smith,Resolved,48,35.88,Yes,No
+TKT-10001,2026-03-27 00:38:00,2026-03-27 06:51:12,Software,Medium,Taylor Smith,Resolved,24,6.22,Yes,No
+TKT-10975,2026-02-25 02:19:00,2026-02-25 06:42:24,Network,Medium,Taylor Smith,Resolved,24,4.39,Yes,No
+TKT-10852,2026-03-13 21:13:00,2026-03-14 00:24:24,Email,Medium,Parker Thomas,Resolved,24,3.19,Yes,No
+TKT-10512,2026-04-25 02:17:00,2026-04-25 03:52:24,Software,Medium,Parker Thomas,Resolved,24,1.59,Yes,No
+TKT-10061,2026-01-04 00:50:00,2026-01-04 07:07:24,Software,Medium,Riley Johnson,Resolved,24,6.29,Yes,No
+TKT-10790,2026-06-02 23:18:00,2026-06-03 03:44:24,VPN,Medium,Taylor Smith,Resolved,24,4.44,Yes,No
+TKT-10840,2026-03-24 12:04:00,2026-03-24 13:30:24,Account Access,Medium,Parker Thomas,Resolved,24,1.44,Yes,No
+TKT-10390,2026-01-06 11:20:00,2026-01-07 01:35:36,VPN,Medium,Parker Thomas,Resolved,24,14.26,Yes,No
+TKT-10662,2026-02-18 06:42:00,2026-02-18 18:01:12,Network,Low,Cameron Moore,Resolved,48,11.32,Yes,No
+TKT-10007,2026-03-18 21:48:00,2026-03-19 10:40:48,Software,Medium,Morgan Davis,Closed,24,12.88,Yes,No
+TKT-10076,2026-06-25 21:21:00,2026-06-26 07:18:00,Account Access,Medium,Cameron Moore,Escalated,24,9.95,Yes,Yes
+TKT-10967,2026-06-16 06:44:00,2026-06-16 10:00:12,Account Access,High,Parker Thomas,Closed,8,3.27,Yes,No
+TKT-10542,2026-05-06 20:41:00,2026-05-07 15:17:00,Software,Low,Morgan Davis,Closed,48,18.6,Yes,No
+TKT-10751,2026-01-18 22:31:00,2026-01-19 22:10:00,Software,Low,Cameron Moore,Resolved,48,23.65,Yes,No
+TKT-10120,2026-06-03 17:24:00,2026-06-04 03:07:48,VPN,Medium,Jordan Lee,Resolved,24,9.73,Yes,No
+TKT-10560,2026-05-25 10:21:00,2026-05-25 17:31:48,VPN,Medium,Riley Johnson,Resolved,24,7.18,Yes,No
+TKT-11021,2026-02-05 17:50:00,2026-02-06 00:33:12,Account Access,Medium,Morgan Davis,Resolved,24,6.72,Yes,No
+TKT-11162,2026-06-05 17:37:00,2026-06-05 23:16:36,Hardware,Critical,Avery Wilson,Resolved,4,5.66,No,No
+TKT-10806,2026-05-01 05:07:00,2026-05-01 16:07:00,Software,High,Parker Thomas,Resolved,8,11.0,No,No
+TKT-10026,2026-02-15 10:05:00,2026-02-15 19:43:24,Software,Low,Parker Thomas,Resolved,48,9.64,Yes,No
+TKT-10289,2026-05-31 19:28:00,2026-06-01 03:41:12,Software,Medium,Casey Brown,Resolved,24,8.22,Yes,No
+TKT-10476,2026-06-30 09:03:00,2026-06-30 13:39:36,VPN,High,Taylor Smith,Resolved,8,4.61,Yes,No
+TKT-11247,2026-03-30 20:09:00,2026-03-31 06:04:12,Software,Low,Cameron Moore,Closed,48,9.92,Yes,No
+TKT-10828,2026-05-14 15:53:00,2026-05-15 18:57:48,Software,Low,Casey Brown,Resolved,48,27.08,Yes,No
+TKT-10100,2026-01-08 01:32:00,2026-01-08 02:43:24,Email,Critical,Casey Brown,Resolved,4,1.19,Yes,No
+TKT-11183,2026-02-10 18:43:00,2026-02-11 05:12:24,Account Access,Low,Parker Thomas,Resolved,48,10.49,Yes,No
+TKT-11036,2026-04-08 04:47:00,2026-04-08 16:20:36,,Low,Casey Brown,Resolved,48,11.56,Yes,No
+TKT-10038,2026-06-05 22:48:00,2026-06-06 04:35:24,Network,Medium,Casey Brown,Resolved,24,5.79,Yes,No
+TKT-10934,2026-01-17 23:20:00,2026-01-18 04:54:12,VPN,High,Riley Johnson,Resolved,8,5.57,Yes,No
+TKT-10168,2026-03-30 20:38:00,2026-03-31 22:28:24,Hardware,Low,Jordan Lee,Resolved,48,25.84,Yes,No
+TKT-10306,2026-06-01 20:04:00,2026-06-02 02:38:12,Email,Low,Avery Wilson,Closed,48,6.57,Yes,No
+TKT-10300,2026-04-29 04:15:00,2026-04-29 06:41:24,Account Access,High,Avery Wilson,Closed,8,2.44,Yes,No
+TKT-10164,2026-05-26 22:35:00,2026-05-27 19:53:00,VPN,Medium,Avery Wilson,Resolved,24,21.3,Yes,No
+TKT-10307,2026-02-05 15:39:00,2026-02-05 21:32:24,VPN,Low,Jordan Lee,Resolved,48,5.89,Yes,No
+TKT-10031,2026-06-14 01:56:00,2026-06-14 10:08:00,Network,Critical,Jordan Lee,Closed,4,8.2,No,No
+TKT-11128,2026-01-06 03:49:00,2026-01-07 04:01:36,Network,Medium,Riley Johnson,Resolved,24,24.21,No,No
+TKT-10347,2026-06-15 09:54:00,2026-06-16 01:13:12,Hardware,Low,Riley Johnson,Resolved,48,15.32,Yes,No
+TKT-10939,2026-03-22 01:41:00,2026-03-22 09:09:12,Email,Medium,Cameron Moore,Resolved,24,7.47,Yes,No
+TKT-10242,2026-02-22 22:46:00,2026-02-23 00:20:48,Account Access,Medium,Morgan Davis,Resolved,24,1.58,Yes,No
+TKT-10821,2026-04-26 20:22:00,2026-04-28 07:10:00,Hardware,Medium,Cameron Moore,Escalated,24,34.8,No,Yes
+TKT-10850,2026-03-03 18:21:00,2026-03-04 14:34:48,Hardware,Medium,Avery Wilson,Closed,24,20.23,Yes,No
+TKT-10772,2026-06-03 05:16:00,2026-06-03 12:43:36,Network,Medium,Riley Johnson,Closed,24,7.46,Yes,No
+TKT-10267,2026-03-30 23:39:00,2026-03-31 05:14:24,Email,High,Jordan Lee,Resolved,8,5.59,Yes,No
+TKT-10210,2026-05-28 03:48:00,2026-05-28 20:24:00,Network,Medium,Morgan Davis,Resolved,24,16.6,Yes,No
+TKT-10678,2026-01-31 19:59:00,2026-01-31 23:08:36,Software,Critical,Parker Thomas,Closed,4,3.16,Yes,No
+TKT-10323,2026-05-08 12:35:00,2026-05-09 03:50:00,Email,Medium,Parker Thomas,Closed,24,15.25,Yes,No
+TKT-10280,2026-01-28 15:53:00,2026-01-29 15:24:12,VPN,Medium,Taylor Smith,Resolved,24,23.52,Yes,No
+TKT-11199,2026-02-09 23:48:00,2026-02-10 15:43:48,Hardware,Medium,Casey Brown,Resolved,24,15.93,Yes,No
+TKT-11130,2026-02-08 19:13:00,2026-02-08 23:53:12,Email,High,Taylor Smith,Resolved,8,4.67,Yes,No
+TKT-10471,2026-04-30 15:56:00,2026-05-01 01:16:24,Network,Medium,Parker Thomas,Closed,24,9.34,Yes,No
+TKT-10466,2026-04-29 23:42:00,2026-04-30 01:15:36,Hardware,Low,Cameron Moore,Resolved,48,1.56,Yes,No
+TKT-10737,2026-06-03 14:35:00,2026-06-04 04:18:48,Hardware,Medium,Avery Wilson,Escalated,24,13.73,Yes,Yes
+TKT-10785,2026-01-27 14:41:00,2026-01-28 00:26:00,Network,Medium,Morgan Davis,Resolved,24,9.75,Yes,No
+TKT-10024,2026-02-11 19:35:00,2026-02-12 01:02:36,Software,High,Taylor Smith,Resolved,8,5.46,Yes,No
+TKT-10735,2026-02-18 13:29:00,2026-02-18 16:20:36,VPN,High,Parker Thomas,Closed,8,2.86,Yes,No
+TKT-10191,2026-03-05 12:22:00,2026-03-05 23:25:00,Software,Low,Avery Wilson,Escalated,48,11.05,Yes,Yes
+TKT-11146,2026-02-19 05:10:00,2026-02-19 06:18:24,Email,Medium,Cameron Moore,Resolved,24,1.14,Yes,No
+TKT-10561,2026-06-04 14:35:00,2026-06-05 06:21:12,Hardware,Medium,Morgan Davis,Escalated,24,15.77,Yes,Yes
+TKT-10946,2026-06-13 00:46:00,2026-06-13 02:59:48,Account Access,Medium,Riley Johnson,Closed,24,2.23,Yes,No
+TKT-10297,2026-03-20 05:41:00,2026-03-20 21:03:48,VPN,Low,Jordan Lee,Resolved,48,15.38,Yes,No
+TKT-10911,2026-02-01 05:22:00,2026-02-01 07:16:36,Account Access,Critical,Taylor Smith,Resolved,4,1.91,Yes,No
+TKT-11231,2026-05-09 00:28:00,2026-05-09 09:53:12,Email,High,Riley Johnson,Resolved,8,9.42,No,No
+TKT-10266,2026-01-10 17:45:00,2026-01-11 06:02:24,Email,Medium,Morgan Davis,Resolved,24,12.29,Yes,No
+TKT-10681,2026-04-26 19:59:00,2026-04-27 03:32:36,Hardware,Medium,Avery Wilson,Resolved,24,7.56,Yes,No
+TKT-10336,2026-02-06 05:03:00,2026-02-06 09:07:48,Software,High,Parker Thomas,Resolved,8,4.08,Yes,No
+TKT-10184,2026-04-21 06:58:00,2026-04-21 11:07:00,Account Access,Medium,Riley Johnson,Resolved,24,4.15,Yes,No
+TKT-11185,2026-03-29 17:07:00,2026-03-30 17:49:36,Hardware,Medium,Taylor Smith,Closed,24,24.71,No,No
+TKT-10399,2026-03-29 21:11:00,2026-03-30 02:21:48,VPN,Critical,Riley Johnson,Resolved,4,5.18,No,No
+TKT-10322,2026-03-16 03:48:00,2026-03-17 00:28:48,VPN,High,Jordan Lee,Closed,8,20.68,No,No
+TKT-10691,2026-01-17 08:09:00,2026-01-18 12:56:24,Software,Medium,Parker Thomas,Resolved,24,28.79,No,No
+TKT-10459,2026-04-16 01:30:00,2026-04-16 08:12:00,VPN,Low,Jordan Lee,Escalated,48,6.7,Yes,Yes
+TKT-10839,2026-06-14 22:27:00,2026-06-15 19:40:48,VPN,Low,Cameron Moore,Closed,48,21.23,Yes,No
+TKT-10104,2026-05-21 19:23:00,2026-05-21 21:22:24,Account Access,High,Taylor Smith,Resolved,8,1.99,Yes,No
+TKT-10714,2026-02-04 10:35:00,2026-02-04 12:34:24,Account Access,High,Morgan Davis,Resolved,8,1.99,Yes,No
+TKT-10643,2026-06-21 09:19:00,2026-06-21 11:25:36,Software,High,Casey Brown,Resolved,8,2.11,Yes,No
+TKT-10515,2026-05-18 06:17:00,2026-05-18 09:30:48,Email,Medium,Cameron Moore,Resolved,24,3.23,Yes,No
+TKT-11153,2026-06-21 02:17:00,2026-06-21 17:09:12,Network,Medium,Avery Wilson,Resolved,24,14.87,Yes,No
+TKT-10778,2026-04-27 04:07:00,2026-04-27 16:14:48,Hardware,Low,Morgan Davis,Resolved,48,12.13,Yes,No
+TKT-10752,2026-03-03 21:48:00,2026-03-04 05:29:24,Software,High,Jordan Lee,Resolved,8,7.69,Yes,No
+TKT-10633,2026-02-22 05:40:00,2026-02-22 07:04:00,Account Access,High,Taylor Smith,Resolved,8,1.4,Yes,No
+TKT-10501,2026-02-15 23:26:00,2026-02-16 01:09:48,Account Access,Medium,Cameron Moore,Closed,24,1.73,Yes,No
+TKT-10288,2026-02-16 23:32:00,2026-02-17 03:53:00,Network,High,Morgan Davis,Closed,8,4.35,Yes,No
+TKT-10212,2026-05-22 07:02:00,2026-05-22 15:18:48,Network,Medium,Taylor Smith,Closed,24,8.28,Yes,No
+TKT-10087,2026-02-25 22:37:00,2026-02-26 03:27:24,Software,High,Avery Wilson,Escalated,8,4.84,Yes,Yes
+TKT-10310,2026-04-20 15:01:00,2026-04-20 18:05:48,Network,Critical,Riley Johnson,Closed,4,3.08,Yes,No
+TKT-11154,2026-02-08 20:39:00,2026-02-09 05:30:36,Email,Medium,Casey Brown,Escalated,24,8.86,Yes,Yes
+TKT-10138,2026-02-04 08:24:00,2026-02-05 10:25:12,Hardware,Low,Jordan Lee,Resolved,48,26.02,Yes,No
+TKT-10760,2026-01-15 11:18:00,2026-01-15 15:23:24,Network,Medium,Cameron Moore,Closed,24,4.09,Yes,No
+TKT-10463,2026-02-07 20:45:00,2026-02-08 01:26:24,VPN,Low,Casey Brown,Escalated,48,4.69,Yes,Yes
+TKT-10995,2026-04-21 08:27:00,2026-04-21 17:16:48,Software,High,Morgan Davis,Resolved,8,8.83,No,No
+TKT-11046,2026-02-20 15:54:00,2026-02-20 20:09:36,Email,High,Avery Wilson,Resolved,8,4.26,Yes,No
+TKT-10745,2026-03-06 16:18:00,2026-03-06 18:40:48,VPN,High,Parker Thomas,Resolved,8,2.38,Yes,No
+TKT-10960,2026-02-20 03:26:00,2026-02-20 08:11:36,Account Access,High,Avery Wilson,Resolved,8,4.76,Yes,No
+TKT-10062,2026-01-30 05:26:00,2026-01-31 01:05:00,Network,High,Cameron Moore,Resolved,8,19.65,No,No
+TKT-10865,2026-06-11 09:15:00,2026-06-11 13:36:36,Network,Medium,Jordan Lee,Resolved,24,4.36,Yes,No
+TKT-10982,2026-01-17 23:19:00,2026-01-18 08:02:48,Email,Low,Taylor Smith,Closed,48,8.73,Yes,No
+TKT-10856,2026-02-22 01:00:00,2026-02-22 07:09:36,Account Access,Medium,Parker Thomas,Resolved,24,6.16,Yes,No
+TKT-11063,2026-04-09 04:52:00,2026-04-09 08:20:12,Software,Critical,Parker Thomas,Resolved,4,3.47,Yes,No
+TKT-11163,2026-02-21 08:37:00,2026-02-21 09:41:12,Account Access,Low,Morgan Davis,Resolved,48,1.07,Yes,No
+TKT-11064,2026-06-13 18:45:00,2026-06-13 21:21:36,Email,Low,Taylor Smith,Resolved,48,2.61,Yes,No
+TKT-10128,2026-05-16 14:16:00,2026-05-16 22:31:36,Network,Medium,Riley Johnson,Closed,24,8.26,Yes,No
+TKT-10597,2026-03-21 23:32:00,2026-03-22 02:05:36,Software,High,Cameron Moore,Escalated,8,2.56,Yes,Yes
+TKT-11245,2026-03-19 15:17:00,2026-03-19 21:43:24,Email,Medium,Morgan Davis,Resolved,24,6.44,Yes,No
+TKT-11024,2026-05-17 20:57:00,2026-05-19 10:28:48,,Low,Cameron Moore,Resolved,48,37.53,Yes,No
+TKT-11039,2026-03-31 18:18:00,2026-04-01 01:22:12,VPN,Medium,Parker Thomas,Resolved,24,7.07,Yes,No
+TKT-10608,2026-05-22 18:47:00,2026-05-23 02:39:48,Account Access,Low,Taylor Smith,Escalated,48,7.88,Yes,Yes
+TKT-10287,2026-04-18 18:56:00,2026-04-19 10:47:00,Hardware,Medium,Parker Thomas,Closed,24,15.85,Yes,No
+TKT-10665,2026-05-31 03:36:00,2026-05-31 13:16:48,Network,Medium,Cameron Moore,Resolved,24,9.68,Yes,No
+TKT-10039,2026-04-02 00:48:00,2026-04-02 06:10:12,Account Access,Medium,Casey Brown,Closed,24,5.37,Yes,No
+TKT-10284,2026-02-15 16:38:00,2026-02-15 18:25:24,Network,High,Riley Johnson,Closed,8,1.79,Yes,No
+TKT-10352,2026-04-08 09:12:00,2026-04-08 12:24:36,Account Access,Medium,Riley Johnson,Closed,24,3.21,Yes,No
+TKT-10129,2026-06-01 14:51:00,2026-06-01 18:28:48,Account Access,Medium,Cameron Moore,Resolved,24,3.63,Yes,No
+TKT-11187,2026-04-30 23:52:00,2026-05-01 04:39:24,Network,Medium,Jordan Lee,Resolved,24,4.79,Yes,No
+TKT-10863,2026-04-18 18:17:00,2026-04-19 06:35:36,Network,Critical,Avery Wilson,Resolved,4,12.31,No,No
+TKT-10327,2026-01-25 10:18:00,2026-01-25 14:44:24,Account Access,medium,Parker Thomas,Resolved,24,4.44,Yes,No
+TKT-10759,2026-06-15 17:44:00,2026-06-16 03:54:48,Hardware,High,Cameron Moore,Resolved,8,10.18,No,No
+TKT-10137,2026-03-22 00:32:00,2026-03-22 12:32:36,Network,High,Morgan Davis,Escalated,8,12.01,No,Yes
+TKT-10370,2026-04-13 21:58:00,2026-04-14 00:31:00,Account Access,Medium,Taylor Smith,Closed,24,2.55,Yes,No
+TKT-10878,2026-06-27 12:49:00,2026-06-27 15:52:36,Network,Medium,Avery Wilson,Closed,24,3.06,Yes,No
+TKT-10317,2026-03-24 21:46:00,2026-03-26 05:01:00,Hardware,Medium,Taylor Smith,Resolved,24,31.25,No,No
+TKT-11188,2026-06-28 22:58:00,2026-06-29 05:32:48,Account Access,Medium,Morgan Davis,Resolved,24,6.58,Yes,No
+TKT-10638,2026-04-02 03:58:00,2026-04-02 06:58:36,Software,Medium,Morgan Davis,Resolved,24,3.01,Yes,No
+TKT-11009,2026-04-27 00:59:00,2026-04-27 04:50:00,VPN,Low,Riley Johnson,Resolved,48,3.85,Yes,No
+TKT-10388,2026-05-22 20:06:00,2026-05-22 23:09:00,Account Access,Medium,Parker Thomas,Resolved,24,3.05,Yes,No
+TKT-10980,2026-06-04 04:21:00,2026-06-05 05:29:24,Software,Medium,Casey Brown,Escalated,24,25.14,No,Yes
+TKT-10494,2026-04-02 13:33:00,2026-04-02 18:59:24,Account Access,High,Morgan Davis,Closed,8,5.44,Yes,No
+TKT-11214,2026-03-17 15:44:00,2026-03-19 14:50:36,Network,Medium,Cameron Moore,Resolved,24,47.11,No,No
+TKT-10257,2026-06-14 20:22:00,2026-06-15 03:38:48,Account Access,Medium,Riley Johnson,Resolved,24,7.28,Yes,No
+TKT-10389,2026-05-02 05:28:00,2026-05-03 06:47:12,Hardware,Medium,Cameron Moore,Escalated,24,25.32,No,Yes
+TKT-10343,2026-05-22 09:54:00,2026-05-22 11:22:48,Software,High,Riley Johnson,Closed,8,1.48,Yes,No
+TKT-10321,2026-05-19 11:35:00,2026-05-19 15:03:48,Account Access,Medium,Avery Wilson,Closed,24,3.48,Yes,No
+TKT-10413,2026-04-04 03:09:00,2026-04-04 08:06:00,Account Access,Medium,Cameron Moore,Resolved,24,4.95,Yes,No
+TKT-10312,2026-05-16 14:46:00,2026-05-16 16:37:36,VPN,High,Taylor Smith,Resolved,8,1.86,Yes,No
+TKT-10422,2026-02-24 03:45:00,2026-02-24 08:42:00,Account Access,Low,Parker Thomas,Resolved,48,4.95,Yes,No
+TKT-10574,2026-02-07 02:01:00,2026-02-07 08:23:48,Account Access,Medium,Taylor Smith,Resolved,24,6.38,Yes,No
+TKT-10783,2026-03-02 01:19:00,2026-03-02 17:41:48,Software,Low,Taylor Smith,Resolved,48,16.38,Yes,No
+TKT-10037,2026-06-30 01:15:00,2026-06-30 02:35:24,Software,Critical,Jordan Lee,Closed,4,1.34,Yes,No
+TKT-10870,2026-01-16 09:17:00,2026-01-16 10:53:00,Hardware,High,Morgan Davis,Closed,8,1.6,Yes,No
+TKT-10647,2026-03-21 21:08:00,2026-03-22 02:45:12,Email,Medium,Taylor Smith,Escalated,24,5.62,Yes,Yes
+TKT-10163,2026-01-22 12:55:00,2026-01-22 19:05:48,Software,Medium,Taylor Smith,Resolved,24,6.18,Yes,No
+TKT-10673,2026-06-08 00:13:00,2026-06-09 02:57:24,Hardware,Medium,Parker Thomas,Escalated,24,26.74,No,Yes
+TKT-10043,2026-03-27 10:17:00,2026-03-27 22:26:36,Account Access,Medium,Jordan Lee,Resolved,24,12.16,Yes,No
+TKT-10538,2026-03-15 14:30:00,2026-03-15 17:12:00,Hardware,Low,Cameron Moore,Closed,48,2.7,Yes,No
+TKT-10298,2026-04-02 22:46:00,2026-04-03 00:35:12,Email,High,Riley Johnson,Resolved,8,1.82,Yes,No
+TKT-10682,2026-03-26 11:32:00,2026-03-26 17:12:12,Email,Medium,Morgan Davis,Resolved,24,5.67,Yes,No
+TKT-10478,2026-03-15 22:23:00,2026-03-16 01:38:36,VPN,High,Taylor Smith,Resolved,8,3.26,Yes,No
+TKT-10813,2026-05-05 04:32:00,2026-05-05 13:11:00,Network,Medium,Avery Wilson,Closed,24,8.65,Yes,No
+TKT-11135,2026-06-28 09:54:00,2026-06-28 15:10:48,Software,Medium,Taylor Smith,Resolved,24,5.28,yes,No
+TKT-10349,2026-04-04 09:03:00,2026-04-04 15:51:00,Account Access,Low,Cameron Moore,Resolved,48,6.8,Yes,No
+TKT-10130,2026-04-29 12:11:00,2026-04-29 17:57:12,Email,High,Avery Wilson,Closed,8,5.77,Yes,No
+TKT-11205,2026-01-17 08:21:00,2026-01-17 18:29:24,VPN,High,Parker Thomas,Resolved,8,10.14,No,No
+TKT-10551,2026-06-03 19:04:00,2026-06-03 19:59:48,Email,Low,Parker Thomas,Closed,48,0.93,Yes,No
+TKT-10250,2026-05-18 18:34:00,2026-05-19 04:41:48,Account Access,Medium,Cameron Moore,Closed,24,10.13,Yes,No
+TKT-10695,2026-02-17 19:45:00,2026-02-19 06:52:48,Network,Medium,Taylor Smith,Resolved,24,35.13,No,No
+TKT-10013,2026-04-28 04:26:00,2026-04-29 06:29:36,Network,High,Taylor Smith,Resolved,8,26.06,No,No
+TKT-10644,2026-01-15 06:16:00,2026-01-15 07:58:00,Network,High,,Resolved,8,1.7,Yes,No
+TKT-10858,2026-03-04 18:50:00,2026-03-04 19:36:12,Account Access,Critical,Parker Thomas,Resolved,4,0.77,Yes,No
+TKT-10279,2026-05-04 16:48:00,2026-05-05 06:07:48,Network,Low,Jordan Lee,Resolved,48,13.33,Yes,No
+TKT-11233,2026-03-08 11:37:00,2026-03-08 19:23:12,Email,Medium,Morgan Davis,Closed,24,7.77,Yes,No
+TKT-10945,2026-01-25 09:00:00,2026-01-26 00:06:00,Software,High,Jordan Lee,Closed,8,15.1,No,No
+TKT-10579,2026-02-08 22:49:00,2026-02-09 02:56:48,Software,Medium,Taylor Smith,Resolved,24,4.13,Yes,No
+TKT-10371,2026-02-02 20:43:00,2026-02-03 14:58:00,VPN,Low,Morgan Davis,Resolved,48,18.25,Yes,No
+TKT-11012,2026-01-20 10:52:00,2026-01-20 12:49:36,Account Access,Medium,Casey Brown,Resolved,24,1.96,Yes,No
+TKT-10348,2026-04-10 06:43:00,2026-04-11 03:56:48,Network,Medium,Avery Wilson,Resolved,24,21.23,Yes,No
+TKT-10520,2026-06-18 14:09:00,2026-06-18 19:51:36,Email,Medium,Parker Thomas,Closed,24,5.71,Yes,No
+TKT-10956,2026-04-23 10:26:00,2026-04-23 22:29:36,Network,Medium,Taylor Smith,Resolved,24,12.06,Yes,No
+TKT-10223,2026-03-24 04:05:00,2026-03-24 08:57:48,Software,High,Casey Brown,Resolved,8,4.88,Yes,No
+TKT-10890,2026-06-05 02:24:00,2026-06-05 07:20:24,Account Access,Critical,Cameron Moore,Closed,4,4.94,No,No
+TKT-10083,2026-06-28 11:08:00,2026-06-29 11:48:12,Network,Medium,Cameron Moore,Resolved,24,24.67,No,No
+TKT-10090,2026-05-18 23:13:00,2026-05-19 04:19:00,VPN,Medium,Jordan Lee,Closed,24,5.1,Yes,No
+TKT-10757,2026-02-16 03:13:00,2026-02-17 08:37:00,VPN,Low,Morgan Davis,Resolved,48,29.4,Yes,No
+TKT-10404,2026-03-23 02:56:00,2026-03-23 09:37:24,Email,Low,Casey Brown,Resolved,48,6.69,Yes,No
+TKT-10207,2026-03-19 04:47:00,2026-03-19 09:48:48,Account Access,Medium,Casey Brown,Resolved,24,5.03,Yes,No
+TKT-10032,2026-05-30 01:36:00,2026-05-31 00:48:36,Network,Medium,Riley Johnson,Closed,24,23.21,Yes,No
+TKT-10990,2026-03-13 04:23:00,2026-03-14 00:42:48,Hardware,Medium,Cameron Moore,Resolved,24,20.33,Yes,No
+TKT-10617,2026-03-02 12:32:00,2026-03-02 16:05:36,Email,High,Morgan Davis,Resolved,8,3.56,Yes,No
+TKT-10582,2026-01-22 21:04:00,2026-01-23 01:46:36,Software,Medium,Casey Brown,Resolved,24,4.71,Yes,No
+TKT-10218,2026-05-11 02:52:00,2026-05-11 05:51:24,VPN,Medium,Cameron Moore,Resolved,24,2.99,Yes,No
+TKT-10789,2026-05-13 08:23:00,2026-05-14 02:02:36,Software,Medium,Morgan Davis,Resolved,24,17.66,Yes,No
+TKT-10416,2026-04-03 21:12:00,2026-04-04 01:00:00,Email,Medium,Cameron Moore,Resolved,24,3.8,Yes,No
+TKT-10968,2026-03-18 19:33:00,2026-03-18 21:27:00,Account Access,Critical,Cameron Moore,Resolved,4,1.9,Yes,No
+TKT-10294,2026-06-06 18:41:00,2026-06-06 19:54:12,Account Access,Medium,Jordan Lee,Closed,24,1.22,Yes,No
+TKT-11052,2026-03-15 15:30:00,2026-03-16 00:43:12,Network,Critical,Avery Wilson,Resolved,4,9.22,No,No
+TKT-10182,2026-04-07 23:42:00,2026-04-08 05:10:48,VPN,Medium,Cameron Moore,Closed,24,5.48,Yes,No
+TKT-10827,2026-02-07 21:38:00,2026-02-08 05:43:24,Email,Low,Parker Thomas,Resolved,48,8.09,Yes,No
+TKT-10719,2026-04-14 21:43:00,2026-04-15 04:50:12,,Low,Parker Thomas,Resolved,48,7.12,Yes,No
+TKT-10684,2026-06-05 01:39:00,2026-06-05 07:01:12,Email,Medium,Jordan Lee,Resolved,24,5.37,Yes,No
+TKT-11114,2026-04-16 01:50:00,2026-04-16 05:32:36,Network,High,Jordan Lee,Closed,8,3.71,Yes,No
+TKT-10089,2026-06-05 06:59:00,2026-06-05 21:02:00,Network,Medium,Morgan Davis,Resolved,24,14.05,Yes,No
+TKT-10133,2026-06-14 15:04:00,2026-06-14 16:23:48,VPN,Low,Parker Thomas,Resolved,48,1.33,Yes,No
+TKT-11088,2026-03-17 13:19:00,2026-03-17 18:07:36,Software,Critical,Parker Thomas,Resolved,4,4.81,No,No
+TKT-10941,2026-01-26 14:35:00,2026-01-27 17:39:48,Hardware,Medium,Casey Brown,Resolved,24,27.08,No,No
+TKT-10680,2026-06-25 14:17:00,2026-06-25 18:30:48,Email,Critical,Avery Wilson,Closed,4,4.23,No,No
+TKT-10703,2026-05-14 03:12:00,2026-05-14 11:16:12,Hardware,Medium,Taylor Smith,Closed,24,8.07,Yes,No
+TKT-10523,2026-01-09 00:53:00,2026-01-09 11:14:00,Email,Medium,Riley Johnson,Resolved,24,10.35,Yes,No
+TKT-11069,2026-05-20 09:24:00,2026-05-20 13:40:12,Network,High,Morgan Davis,Resolved,8,4.27,Yes,No
+TKT-10244,2026-04-17 14:48:00,2026-04-17 21:10:12,VPN,High,Riley Johnson,Escalated,8,6.37,Yes,Yes
+TKT-10601,2026-05-18 11:24:00,2026-05-18 18:11:24,Network,Low,Taylor Smith,Resolved,48,6.79,Yes,No
+TKT-11023,2026-04-01 05:53:00,2026-04-01 15:43:24,Email,Medium,Riley Johnson,Closed,24,9.84,Yes,No
+TKT-10308,2026-03-29 14:17:00,2026-03-29 15:02:00,Software,Medium,Cameron Moore,Closed,24,0.75,Yes,No
+TKT-10892,2026-04-30 07:34:00,2026-04-30 14:53:12,VPN,Medium,Cameron Moore,Closed,24,7.32,Yes,No
+TKT-10064,2026-06-28 16:40:00,2026-06-29 08:39:24,Account Access,Low,Morgan Davis,Closed,48,15.99,Yes,No
+TKT-10374,2026-06-04 08:47:00,2026-06-04 12:02:00,Software,Low,Parker Thomas,Closed,48,3.25,Yes,No
+TKT-11067,2026-01-17 16:54:00,2026-01-18 07:18:00,Network,Medium,Jordan Lee,Resolved,24,14.4,Yes,No
+TKT-10593,2026-04-15 21:40:00,2026-04-16 15:15:24,Hardware,Medium,Parker Thomas,Resolved,24,17.59,Yes,No
+TKT-11079,2026-04-26 12:48:00,2026-04-26 14:57:36,Software,High,Casey Brown,Closed,8,2.16,Yes,No
+TKT-11220,2026-01-17 12:41:00,2026-01-18 14:51:48,Network,Medium,Avery Wilson,Closed,24,26.18,No,No
+TKT-10991,2026-03-01 03:05:00,2026-03-01 06:29:36,VPN,Medium,Jordan Lee,Closed,24,3.41,Yes,No
+TKT-10670,2026-05-02 23:10:00,2026-05-03 09:25:36,Network,Medium,Avery Wilson,Escalated,24,10.26,Yes,Yes
+TKT-10798,2026-05-02 09:58:00,2026-05-02 10:27:24,Account Access,Low,Cameron Moore,Resolved,48,0.49,Yes,No
+TKT-11238,2026-05-27 17:06:00,2026-05-28 07:24:36,Software,Low,Taylor Smith,Resolved,48,14.31,Yes,No
+TKT-10671,2026-02-25 01:52:00,2026-02-25 03:46:00,Account Access,Low,Taylor Smith,Escalated,48,1.9,Yes,Yes
+TKT-10318,2026-04-11 04:00:00,2026-04-11 07:06:00,Email,Medium,Taylor Smith,Resolved,24,3.1,Yes,No
+TKT-10873,2026-01-28 11:21:00,2026-01-28 18:52:12,Network,High,Morgan Davis,Resolved,8,7.52,Yes,No
+TKT-10450,2026-04-14 11:01:00,2026-04-14 15:50:12,Network,Critical,Morgan Davis,Resolved,4,4.82,No,No
+TKT-10924,2026-01-31 03:18:00,2026-01-31 19:10:48,Hardware,Low,Parker Thomas,Resolved,48,15.88,Yes,No
+TKT-11196,2026-03-26 16:25:00,2026-03-26 22:45:24,Account Access,Medium,Parker Thomas,Resolved,24,6.34,Yes,No
+TKT-11151,2026-03-13 23:56:00,2026-03-14 07:47:00,Hardware,Critical,Taylor Smith,Resolved,4,7.85,No,No
+TKT-10628,2026-01-05 11:09:00,2026-01-05 14:16:12,Account Access,Critical,Morgan Davis,Closed,4,3.12,Yes,No
+TKT-10237,2026-05-06 07:57:00,2026-05-06 17:58:12,Software,Low,Cameron Moore,Resolved,48,10.02,Yes,No
+TKT-10832,2026-03-29 20:20:00,2026-03-30 12:57:48,Hardware,Medium,Casey Brown,Resolved,24,16.63,Yes,No
+TKT-10811,2026-02-16 07:54:00,2026-02-17 10:58:48,Network,Low,Parker Thomas,Resolved,48,27.08,Yes,No
+TKT-11142,2026-03-09 20:39:00,2026-03-10 03:16:48,Software,Medium,Morgan Davis,Closed,24,6.63,Yes,No
+TKT-10197,2026-03-27 08:09:00,2026-03-27 10:34:12,Network,Low,Taylor Smith,Closed,48,2.42,Yes,No
+TKT-10624,2026-01-19 08:25:00,2026-01-19 23:32:48,Hardware,Medium,Cameron Moore,Closed,24,15.13,Yes,No
+TKT-10355,2026-02-19 20:15:00,2026-02-20 04:31:12,Network,High,Riley Johnson,Resolved,8,8.27,No,No
+TKT-10613,2026-01-13 03:39:00,2026-01-13 14:58:48,VPN,Medium,Cameron Moore,Resolved,24,11.33,Yes,No
+TKT-10221,2026-02-22 17:30:00,2026-02-22 18:01:12,Account Access,Medium,Cameron Moore,Resolved,24,0.52,Yes,No
+TKT-10446,2026-03-16 22:50:00,2026-03-17 03:11:00,Network,High,Jordan Lee,Closed,8,4.35,Yes,No
+TKT-11060,2026-04-15 02:56:00,2026-04-15 08:04:24,Email,Low,Parker Thomas,Resolved,48,5.14,Yes,No
+TKT-10429,2026-03-05 00:32:00,2026-03-05 04:21:48,VPN,Critical,Casey Brown,Closed,4,3.83,Yes,No
+TKT-10926,2026-01-28 14:58:00,2026-01-28 21:28:36,Software,High,Parker Thomas,Resolved,8,6.51,Yes,No
+TKT-10240,2026-01-13 20:47:00,2026-01-14 11:48:48,Software,Low,Riley Johnson,Resolved,48,15.03,Yes,No
+TKT-10503,2026-03-22 15:48:00,2026-03-23 09:05:24,Network,Medium,Avery Wilson,Resolved,24,17.29,Yes,No
+TKT-10101,2026-05-04 03:10:00,2026-05-04 11:01:36,Account Access,Medium,Riley Johnson,Resolved,24,7.86,Yes,No
+TKT-10683,2026-03-08 03:18:00,2026-03-08 05:49:48,Network,Low,Cameron Moore,Resolved,48,2.53,Yes,No
+TKT-10668,2026-01-07 21:15:00,2026-01-08 03:39:00,Hardware,Medium,Avery Wilson,Closed,24,6.4,Yes,No
+TKT-10380,2026-04-24 07:28:00,2026-04-25 02:50:12,Hardware,Medium,Parker Thomas,Resolved,24,19.37,Yes,No
+TKT-11074,2026-04-11 16:48:00,2026-04-11 18:23:24,Software,Critical,Parker Thomas,Resolved,4,1.59,Yes,No
+TKT-10802,2026-05-10 14:21:00,2026-05-10 20:27:36,VPN,Low,Riley Johnson,Resolved,48,6.11,Yes,No
+TKT-10739,2026-03-17 23:40:00,2026-03-18 06:34:00,Hardware,Medium,Cameron Moore,Closed,24,6.9,Yes,No
+TKT-10073,2026-05-25 12:24:00,2026-05-25 13:10:48,Account Access,Medium,Casey Brown,Resolved,24,0.78,Yes,No
+TKT-10387,2026-05-15 00:26:00,2026-05-15 09:12:48,VPN,High,Riley Johnson,Resolved,8,8.78,No,No
+TKT-10531,2026-05-18 09:52:00,2026-05-18 10:16:00,Account Access,Medium,Parker Thomas,Resolved,24,0.4,Yes,No
+TKT-10077,2026-03-28 14:43:00,2026-03-28 22:20:48,Network,Medium,Riley Johnson,Resolved,24,7.63,Yes,No
+TKT-11202,2026-03-19 13:15:00,2026-03-19 18:46:48,VPN,Low,Taylor Smith,Closed,48,5.53,Yes,No
+TKT-10720,2026-05-13 12:27:00,2026-05-13 17:39:36,Network,High,Casey Brown,Resolved,8,5.21,Yes,No
+TKT-10557,2026-01-05 22:55:00,2026-01-06 03:25:00,Hardware,Critical,Cameron Moore,Resolved,4,4.5,No,No
+TKT-10536,2026-05-26 13:41:00,2026-05-26 20:27:12,Account Access,Low,Cameron Moore,Resolved,48,6.77,Yes,No
+TKT-10256,2026-04-08 22:26:00,2026-04-09 12:20:00,Hardware,Low,Riley Johnson,Resolved,48,13.9,Yes,No
+TKT-11084,2026-01-16 13:49:00,2026-01-16 22:47:48,Hardware,High,Casey Brown,Resolved,8,8.98,No,No
+TKT-10148,2026-06-02 03:30:00,2026-06-03 04:58:48,Network,Low,Avery Wilson,Closed,48,25.48,Yes,No
+TKT-10067,2026-04-09 17:39:00,2026-04-10 00:36:00,Software,High,Avery Wilson,Resolved,8,6.95,Yes,No
+TKT-10436,2026-02-11 05:11:00,2026-02-11 08:20:00,VPN,High,Casey Brown,Resolved,8,3.15,Yes,No
+TKT-11080,2026-02-01 15:46:00,2026-02-01 19:52:36,Account Access,High,Jordan Lee,Resolved,8,4.11,Yes,No
+TKT-10401,2026-01-09 19:03:00,2026-01-09 23:58:12,Email,High,Cameron Moore,Resolved,8,4.92,Yes,No
+TKT-10697,2026-04-30 05:50:00,2026-04-30 08:58:24,Email,Medium,Casey Brown,Resolved,24,3.14,Yes,No
+TKT-10514,2026-04-18 09:25:00,2026-04-18 19:07:00,Software,High,Riley Johnson,Closed,8,9.7,No,No
+TKT-11099,2026-02-05 00:02:00,2026-02-06 04:46:24,Hardware,Medium,Parker Thomas,Escalated,24,28.74,No,Yes
+TKT-10914,2026-06-01 14:41:00,2026-06-02 06:28:24,Software,Critical,Jordan Lee,Closed,4,15.79,No,No
+TKT-11175,2026-04-19 04:06:00,2026-04-19 10:25:48,VPN,Low,,Resolved,48,6.33,Yes,No
+TKT-10740,2026-06-01 02:19:00,2026-06-01 07:34:00,Account Access,Low,Parker Thomas,Escalated,48,5.25,Yes,Yes
+TKT-10398,2026-03-26 06:45:00,2026-03-26 15:35:24,VPN,Medium,Parker Thomas,Resolved,24,8.84,Yes,No
+TKT-11038,2026-03-20 16:16:00,2026-03-20 18:47:48,Software,Critical,Riley Johnson,Resolved,4,2.53,Yes,No
+TKT-11086,2026-01-27 13:04:00,2026-01-27 18:56:48,Account Access,Medium,Taylor Smith,Resolved,24,5.88,Yes,No
+TKT-10314,2026-05-08 22:14:00,2026-05-08 23:42:12,Software,Medium,Jordan Lee,Resolved,24,1.47,Yes,No
+TKT-11173,2026-04-06 16:46:00,2026-04-06 20:55:36,Account Access,Medium,Jordan Lee,Closed,24,4.16,Yes,No
+TKT-10736,2026-02-27 23:06:00,2026-02-28 14:42:36,Network,Low,Avery Wilson,Resolved,48,15.61,Yes,No
+TKT-10906,2026-01-18 21:29:00,2026-01-19 00:18:48,Hardware,High,Jordan Lee,Resolved,8,2.83,Yes,No
+TKT-10884,2026-01-20 23:35:00,2026-01-21 02:30:48,Email,Low,Casey Brown,Closed,48,2.93,Yes,No
+TKT-10173,2026-06-08 06:26:00,2026-06-09 00:06:12,Hardware,Medium,Riley Johnson,Resolved,24,17.67,Yes,No
+TKT-11207,2026-01-28 22:29:00,2026-01-29 01:39:48,Software,Low,Casey Brown,Resolved,48,3.18,Yes,No
+TKT-10065,2026-05-27 22:30:00,2026-05-28 14:43:48,Network,Low,Morgan Davis,Closed,48,16.23,Yes,No
+TKT-10645,2026-05-03 23:35:00,2026-05-05 05:58:24,Hardware,High,Jordan Lee,Resolved,8,30.39,No,No
+TKT-10791,2026-04-07 11:09:00,2026-04-07 15:46:48,Account Access,Low,Casey Brown,Closed,48,4.63,Yes,No
+TKT-10808,2026-04-02 20:40:00,2026-04-03 14:37:36,Hardware,Medium,Casey Brown,Resolved,24,17.96,Yes,No
+TKT-10211,2026-03-15 20:38:00,2026-03-16 00:16:24,VPN,Low,Casey Brown,Resolved,48,3.64,Yes,No
+TKT-10227,2026-02-14 19:24:00,2026-02-15 09:45:36,Network,Low,Riley Johnson,Resolved,48,14.36,Yes,No
+TKT-10256,2026-04-08 22:26:00,2026-04-09 12:20:00,Hardware,Low,Riley Johnson,Resolved,48,13.9,Yes,No
+TKT-10414,2026-01-27 23:20:00,2026-01-28 07:29:00,Network,Low,Casey Brown,Resolved,48,8.15,Yes,No
+TKT-10014,2026-03-03 02:18:00,2026-03-03 12:43:12,Network,Critical,Cameron Moore,Resolved,4,10.42,No,No
+TKT-10775,2026-02-01 04:25:00,2026-02-01 14:06:24,Account Access,Low,Jordan Lee,Resolved,48,9.69,Yes,No
+TKT-10656,2026-06-25 20:44:00,2026-06-26 05:41:36,Hardware,High,Parker Thomas,Resolved,8,8.96,No,No
+TKT-10445,2026-05-21 00:43:00,2026-05-21 04:04:36,Network,High,Taylor Smith,Resolved,8,3.36,Yes,No
+TKT-11107,2026-03-29 18:37:00,2026-03-29 21:48:24,Software,High,Avery Wilson,Resolved,8,3.19,Yes,No
+TKT-10518,2026-05-08 09:17:00,2026-05-09 03:44:00,Software,Low,Riley Johnson,Resolved,48,18.45,Yes,No
+TKT-10519,2026-01-26 18:31:00,2026-01-27 01:32:12,Network,High,Riley Johnson,Resolved,8,7.02,Yes,No
+TKT-10770,2026-04-25 14:48:00,2026-04-25 21:30:36,Email,Medium,Casey Brown,Resolved,24,6.71,Yes,No
+TKT-10649,2026-04-04 16:15:00,2026-04-04 22:24:00,Software,High,Taylor Smith,Closed,8,6.15,Yes,No
+TKT-10305,2026-06-24 15:29:00,2026-06-24 20:39:48,Account Access,Medium,Taylor Smith,Closed,24,5.18,Yes,No
+TKT-10199,2026-05-07 12:28:00,2026-05-07 17:14:48,Software,High,Morgan Davis,Closed,8,4.78,Yes,No
+TKT-11097,2026-02-13 07:17:00,2026-02-14 04:41:36,Network,High,Jordan Lee,Resolved,8,21.41,No,No
+TKT-10675,2026-05-14 07:15:00,2026-05-14 10:45:00,Account Access,Medium,Casey Brown,Closed,24,3.5,Yes,No
+TKT-11132,2026-04-07 04:13:00,2026-04-07 13:08:12,Software,Low,Parker Thomas,Closed,48,8.92,Yes,No
+TKT-10293,2026-01-19 21:36:00,2026-01-20 04:49:48,Email,Medium,Casey Brown,Resolved,24,7.23,Yes,No
+TKT-10030,2026-03-14 02:35:00,2026-03-14 09:09:48,Account Access,Low,Jordan Lee,Resolved,48,6.58,Yes,No
+TKT-10108,2026-03-11 06:59:00,2026-03-11 19:03:48,Software,Medium,Taylor Smith,Closed,24,12.08,Yes,No
+TKT-10553,2026-02-19 03:56:00,2026-02-19 08:42:48,Email,Medium,Casey Brown,Resolved,24,4.78,Yes,No
+TKT-11229,2026-04-15 17:34:00,2026-04-15 21:42:24,VPN,Medium,Taylor Smith,Resolved,24,4.14,Yes,No
+TKT-10580,2026-06-08 14:17:00,2026-06-08 19:36:48,Email,Low,Avery Wilson,Closed,48,5.33,Yes,No
+TKT-10875,2026-03-06 23:45:00,2026-03-07 03:10:48,Software,Medium,Parker Thomas,Resolved,24,3.43,Yes,No
+TKT-10360,2026-04-03 14:34:00,2026-04-03 23:17:48,Software,Medium,Avery Wilson,Resolved,24,8.73,Yes,No
+TKT-10764,2026-01-28 01:53:00,2026-01-28 06:03:12,Software,High,Cameron Moore,Resolved,8,4.17,Yes,No
+TKT-10331,2026-04-19 20:16:00,2026-04-20 07:37:00,Software,Medium,Avery Wilson,Resolved,24,11.35,Yes,No
+TKT-11030,2026-04-28 16:04:00,2026-04-28 18:10:36,VPN,Low,Cameron Moore,Closed,48,2.11,Yes,No
+TKT-10659,2026-05-31 10:19:00,2026-05-31 19:17:12,Network,High,Riley Johnson,Closed,8,8.97,No,No
+TKT-10588,2026-04-13 00:10:00,2026-04-13 03:28:00,Email,Medium,Cameron Moore,Closed,24,3.3,Yes,No
+TKT-11070,2026-01-08 21:56:00,2026-01-09 01:53:36,Account Access,Low,Casey Brown,Resolved,48,3.96,Yes,No
+TKT-10716,2026-06-02 14:55:00,2026-06-02 17:38:12,Software,High,Avery Wilson,Resolved,8,2.72,Yes,No
+TKT-10612,2026-06-12 17:21:00,2026-06-13 03:10:48,Software,High,Riley Johnson,Escalated,8,9.83,No,Yes
+TKT-10050,2026-04-01 14:21:00,2026-04-02 00:51:36,VPN,Low,Morgan Davis,Closed,48,10.51,Yes,No
+TKT-10930,2026-02-16 04:40:00,2026-02-16 06:26:48,Network,Critical,Jordan Lee,Resolved,4,1.78,Yes,No
+TKT-10074,2026-04-18 22:49:00,2026-04-19 18:21:24,Software,Medium,Avery Wilson,Closed,24,19.54,Yes,No
+TKT-11131,2026-05-23 10:25:00,2026-05-23 13:42:24,VPN,High,Avery Wilson,Resolved,8,3.29,Yes,No
+TKT-11232,2026-04-05 10:24:00,2026-04-05 22:17:24,Software,Low,Taylor Smith,Closed,48,11.89,Yes,No
+TKT-10889,2026-06-15 15:47:00,2026-06-16 00:44:36,Network,Low,Cameron Moore,Resolved,48,8.96,Yes,No
+TKT-10585,2026-03-31 02:13:00,2026-03-31 15:09:24,Network,Critical,Taylor Smith,Resolved,4,12.94,No,No
+TKT-11250,2026-02-17 07:41:00,2026-02-17 17:46:24,Software,Medium,Casey Brown,Resolved,24,10.09,Yes,No
+TKT-10140,2026-01-03 02:48:00,2026-01-03 08:10:12,Software,Medium,Morgan Davis,Escalated,24,5.37,Yes,Yes
+TKT-11093,2026-03-28 18:14:00,2026-03-29 07:48:48,VPN,Critical,Jordan Lee,Resolved,4,13.58,No,No
+TKT-11095,2026-06-21 04:09:00,2026-06-21 12:25:48,Account Access,Medium,Avery Wilson,Resolved,24,8.28,Yes,No
+TKT-10386,2026-01-22 01:35:00,2026-01-22 10:12:12,VPN,Medium,Morgan Davis,Resolved,24,8.62,Yes,No
+TKT-10985,2026-04-22 23:35:00,2026-04-23 02:12:48,VPN,High,Cameron Moore,Resolved,8,2.63,Yes,No
+TKT-11228,2026-06-18 05:30:00,2026-06-18 11:36:00,Email,Medium,Taylor Smith,Resolved,24,6.1,Yes,No
+TKT-10075,2026-02-17 15:48:00,2026-02-17 20:50:24,Software,Low,Parker Thomas,Closed,48,5.04,Yes,No
+TKT-10060,2026-02-18 07:32:00,2026-02-18 14:52:24,Software,High,Taylor Smith,Resolved,8,7.34,Yes,No
+TKT-10969,2026-03-16 04:37:00,2026-03-16 06:28:00,Hardware,Medium,Parker Thomas,Resolved,24,1.85,Yes,No
+TKT-10528,2026-01-08 18:49:00,2026-01-09 03:22:36,Hardware,Medium,Parker Thomas,Resolved,24,8.56,Yes,No
+TKT-11117,2026-01-02 04:52:00,2026-01-03 07:28:36,Email,Medium,Riley Johnson,Resolved,24,26.61,No,No
+TKT-10451,2026-04-07 03:25:00,2026-04-07 08:02:12,Network,High,Avery Wilson,Closed,8,4.62,Yes,No
+TKT-10648,2026-03-19 18:08:00,2026-03-19 21:33:48,Account Access,Medium,Parker Thomas,Resolved,24,3.43,Yes,No
+TKT-10881,2026-06-28 22:28:00,2026-06-29 04:49:00,Software,Medium,Parker Thomas,Resolved,24,6.35,Yes,No
+TKT-10246,2026-03-29 05:17:00,2026-03-29 20:11:36,Network,Medium,Jordan Lee,Resolved,24,14.91,Yes,No
+TKT-10261,2026-06-07 05:28:00,2026-06-08 00:46:36,Hardware,Low,Morgan Davis,Resolved,48,19.31,Yes,No
+TKT-10283,2026-02-06 22:53:00,2026-02-07 17:57:12,Network,Medium,Cameron Moore,Resolved,24,19.07,Yes,No
+TKT-10663,2026-04-11 13:56:00,2026-04-11 22:05:00,Account Access,High,Jordan Lee,Resolved,8,8.15,No,No
+TKT-11115,2026-01-11 22:14:00,2026-01-12 16:12:12,Email,Low,Parker Thomas,Resolved,48,17.97,Yes,No
+TKT-10688,2026-06-12 17:08:00,2026-06-12 23:05:36,Email,Low,Morgan Davis,Closed,48,5.96,Yes,No
+TKT-10442,2026-02-19 03:11:00,2026-02-19 05:54:12,Account Access,Medium,Parker Thomas,Resolved,24,2.72,Yes,No
+TKT-10978,2026-01-08 23:43:00,2026-01-09 04:38:12,Network,High,Parker Thomas,Closed,8,4.92,Yes,No
+TKT-10689,2026-01-19 20:06:00,2026-01-20 09:58:48,Software,Medium,Casey Brown,Resolved,24,13.88,Yes,No
+TKT-10552,2026-03-19 03:47:00,2026-03-19 07:16:24,Account Access,Critical,Taylor Smith,Resolved,4,3.49,Yes,No
+TKT-10252,2026-04-07 01:28:00,2026-04-07 11:52:36,Hardware,Low,Parker Thomas,Resolved,48,10.41,Yes,No
+TKT-10041,2026-04-20 04:10:00,2026-04-20 07:15:24,Network,high,Avery Wilson,Closed,8,3.09,Yes,No
+TKT-10729,2026-06-24 23:32:00,2026-06-25 18:33:48,Software,Low,Avery Wilson,Resolved,48,19.03,Yes,No
+TKT-10332,2026-03-07 04:24:00,2026-03-07 04:48:00,Account Access,High,Avery Wilson,Resolved,8,0.4,Yes,No
+TKT-10115,2026-06-29 07:50:00,2026-06-29 12:53:00,Software,High,Casey Brown,Resolved,8,5.05,Yes,No
+TKT-10527,2026-02-27 07:54:00,2026-02-28 04:06:36,Hardware,Medium,Morgan Davis,Resolved,24,20.21,Yes,No
+TKT-10765,2026-04-20 11:24:00,2026-04-21 00:53:24,Network,Medium,Cameron Moore,Resolved,24,13.49,Yes,No
+TKT-10496,2026-03-22 09:34:00,2026-03-22 20:14:12,VPN,High,Riley Johnson,Resolved,8,10.67,No,No
+TKT-10051,2026-03-01 02:54:00,2026-03-01 05:51:36,Account Access,Medium,Taylor Smith,Resolved,24,2.96,Yes,No
+TKT-10417,2026-06-19 11:08:00,2026-06-19 16:38:36,Network,Low,Casey Brown,Resolved,48,5.51,Yes,No
+TKT-11208,2026-04-02 00:00:00,2026-04-02 04:59:24,Hardware,Medium,Cameron Moore,Resolved,24,4.99,Yes,No
+TKT-11014,2026-03-27 08:02:00,2026-03-27 18:45:12,VPN,High,Jordan Lee,Resolved,8,10.72,No,No
+TKT-10509,2026-06-26 18:39:00,2026-06-27 13:29:24,Hardware,Medium,Casey Brown,Resolved,24,18.84,Yes,No
+TKT-11098,2026-05-02 07:17:00,2026-05-02 11:23:36,Account Access,High,Parker Thomas,Resolved,8,4.11,Yes,No
+TKT-10748,2026-01-20 07:50:00,2026-01-20 18:25:24,Software,High,Cameron Moore,Resolved,8,10.59,No,No
+TKT-11005,2026-02-25 00:32:00,2026-02-25 05:26:00,Email,Medium,Morgan Davis,Resolved,24,4.9,Yes,No
+TKT-10121,2026-01-17 11:27:00,2026-01-17 16:10:48,Network,Critical,Riley Johnson,Resolved,4,4.73,No,No
+TKT-10079,2026-03-25 18:54:00,2026-03-25 20:42:00,Account Access,Critical,Avery Wilson,Closed,4,1.8,Yes,No
+TKT-11159,2026-02-08 14:43:00,2026-02-08 19:33:24,Hardware,Medium,Taylor Smith,Closed,24,4.84,Yes,No
+TKT-11178,2026-05-22 04:46:00,2026-05-22 18:31:36,Network,Medium,Taylor Smith,Resolved,24,13.76,Yes,No
+TKT-11122,2026-02-07 14:42:00,2026-02-08 23:17:24,Network,Medium,Parker Thomas,Escalated,24,32.59,No,Yes
+TKT-10698,2026-05-17 18:49:00,2026-05-18 00:18:24,Network,Medium,Parker Thomas,Resolved,24,5.49,Yes,No
+TKT-10247,2026-01-17 20:16:00,2026-01-18 07:55:00,Hardware,Critical,Morgan Davis,Resolved,4,11.65,No,No
+TKT-11138,2026-05-30 04:03:00,2026-05-30 05:37:48,Software,Medium,Parker Thomas,Closed,24,1.58,Yes,No
+TKT-10987,2026-02-02 13:47:00,2026-02-02 15:10:24,Software,Critical,Avery Wilson,Resolved,4,1.39,Yes,No
+TKT-10454,2026-02-03 04:53:00,2026-02-03 08:04:24,VPN,Low,Morgan Davis,Resolved,48,3.19,Yes,No
+TKT-10607,2026-04-29 22:46:00,2026-04-30 05:23:48,Network,Critical,Morgan Davis,Closed,4,6.63,No,No
+TKT-10489,2026-02-14 05:28:00,2026-02-14 21:48:24,Software,Medium,Riley Johnson,Resolved,24,16.34,Yes,No
+TKT-10396,2026-01-04 10:59:00,2026-01-05 19:58:24,Network,Medium,Morgan Davis,Resolved,24,32.99,No,No
+TKT-11235,2026-05-27 06:56:00,2026-05-27 11:27:48,Email,Medium,Parker Thomas,Resolved,24,4.53,Yes,No
+TKT-10473,2026-02-02 01:54:00,2026-02-02 06:30:36,Email,Medium,Avery Wilson,Resolved,24,4.61,Yes,No
+TKT-10309,2026-06-13 15:27:00,2026-06-13 21:03:00,Account Access,Medium,Avery Wilson,Closed,24,5.6,Yes,No
+TKT-10936,2026-05-29 21:20:00,2026-05-31 11:37:24,Network,Medium,Casey Brown,Resolved,24,38.29,No,No
+TKT-11198,2026-04-18 23:46:00,2026-04-19 03:42:24,Email,Medium,Morgan Davis,Resolved,24,3.94,Yes,No
+TKT-10273,2026-06-07 21:51:00,2026-06-07 22:15:00,Account Access,Medium,Riley Johnson,Closed,24,0.4,Yes,No
+TKT-10008,2026-05-25 16:52:00,2026-05-25 18:07:36,Software,High,Morgan Davis,Closed,8,1.26,Yes,No
+TKT-11226,2026-06-30 06:47:00,2026-06-30 14:05:36,Email,High,Parker Thomas,Closed,8,7.31,Yes,No
+TKT-11156,2026-06-02 00:41:00,2026-06-02 11:51:12,VPN,Medium,Avery Wilson,Resolved,24,11.17,Yes,No
+TKT-10325,2026-05-18 00:05:00,2026-05-18 04:16:24,Software,Critical,Taylor Smith,Escalated,4,4.19,No,Yes
+TKT-11248,2026-01-21 06:19:00,2026-01-21 13:39:24,Email,Medium,Morgan Davis,Resolved,24,7.34,Yes,No
+TKT-10943,2026-04-01 09:35:00,2026-04-02 12:44:00,Hardware,Low,Cameron Moore,Resolved,48,27.15,Yes,No
+TKT-10767,2026-04-02 15:24:00,2026-04-02 21:27:36,Account Access,High,Avery Wilson,Closed,8,6.06,Yes,No
+TKT-10782,2026-02-28 00:02:00,2026-02-28 01:50:36,Email,High,Avery Wilson,Resolved,8,1.81,Yes,No
+TKT-10517,2026-06-10 22:31:00,2026-06-11 17:34:00,Hardware,Medium,Avery Wilson,Resolved,24,19.05,Yes,No
+TKT-10132,2026-06-27 00:44:00,2026-06-27 05:21:48,Software,High,Cameron Moore,Resolved,8,4.63,Yes,No
+TKT-10679,2026-06-16 21:13:00,2026-06-17 00:46:00,Hardware,Low,Casey Brown,Resolved,48,3.55,Yes,No
+TKT-10036,2026-05-22 07:24:00,2026-05-22 10:41:24,VPN,High,Cameron Moore,Resolved,8,3.29,Yes,No
+TKT-10526,2026-02-09 21:18:00,2026-02-09 23:30:36,Email,Low,Avery Wilson,Escalated,48,2.21,Yes,Yes
+TKT-10742,2026-01-03 16:13:00,2026-01-03 21:13:00,VPN,Medium,Taylor Smith,Resolved,24,5.0,Yes,No
+TKT-10493,2026-03-09 12:32:00,2026-03-09 21:07:24,Network,Medium,Avery Wilson,Resolved,24,8.59,Yes,No
+TKT-10276,2026-03-24 14:11:00,2026-03-24 19:31:24,Account Access,Low,Avery Wilson,Resolved,48,5.34,Yes,No
+TKT-10727,2026-03-12 12:02:00,2026-03-12 21:08:00,Software,High,Parker Thomas,Resolved,8,9.1,No,No
+TKT-11037,2026-06-19 00:46:00,2026-06-19 05:01:36,VPN,High,Jordan Lee,Resolved,8,4.26,Yes,No
+TKT-10844,2026-01-02 01:42:00,2026-01-02 08:35:24,Email,Low,Cameron Moore,Closed,48,6.89,Yes,No
+TKT-10229,2026-05-06 10:32:00,2026-05-07 20:11:36,Network,High,Cameron Moore,Resolved,8,33.66,No,No
+TKT-10124,2026-02-27 19:58:00,2026-02-28 16:33:24,Hardware,Medium,Morgan Davis,Resolved,24,20.59,Yes,No
+TKT-11149,2026-01-31 06:08:00,2026-01-31 21:07:24,Email,Low,Jordan Lee,Escalated,48,14.99,Yes,Yes
+TKT-10966,2026-05-08 23:28:00,2026-05-09 01:18:24,VPN,High,Avery Wilson,Resolved,8,1.84,Yes,No
+TKT-10427,2026-03-20 07:36:00,2026-03-20 15:09:36,VPN,Medium,Parker Thomas,Resolved,24,7.56,Yes,No
+TKT-10897,2026-04-27 07:01:00,2026-04-28 07:22:36,Network,High,Jordan Lee,Resolved,8,24.36,No,No
+TKT-10525,2026-01-26 04:17:00,2026-01-28 02:24:48,Hardware,Medium,Parker Thomas,Escalated,24,46.13,No,Yes
+TKT-10548,2026-06-03 02:03:00,2026-06-03 06:04:48,Network,Medium,Riley Johnson,Resolved,24,4.03,Yes,No
+TKT-10733,2026-01-27 22:24:00,2026-01-28 03:12:00,Network,High,Casey Brown,Resolved,8,4.8,Yes,No
+TKT-10804,2026-03-19 00:48:00,2026-03-19 05:26:24,Email,Medium,Jordan Lee,Resolved,24,4.64,Yes,No
+TKT-10091,2026-05-20 14:31:00,2026-05-20 18:27:24,Email,Low,Jordan Lee,Resolved,48,3.94,Yes,No
+TKT-11176,2026-06-14 17:26:00,2026-06-15 03:12:12,Hardware,Medium,Casey Brown,Closed,24,9.77,Yes,No
+TKT-10938,2026-06-18 22:44:00,2026-06-19 03:24:48,Network,Low,Avery Wilson,Closed,48,4.68,Yes,No
+TKT-10497,2026-06-23 04:50:00,2026-06-23 07:12:12,Email,High,Cameron Moore,Resolved,8,2.37,Yes,No
+TKT-10917,2026-03-28 10:01:00,2026-03-28 22:03:24,Software,Medium,Morgan Davis,Closed,24,12.04,Yes,No
+TKT-10696,2026-03-29 22:11:00,2026-03-30 05:24:12,Account Access,High,Cameron Moore,Resolved,8,7.22,Yes,No
+TKT-10929,2026-02-13 03:09:00,2026-02-13 12:55:48,Network,Medium,Jordan Lee,Escalated,24,9.78,Yes,Yes
+TKT-10415,2026-05-29 07:30:00,2026-05-30 01:55:48,Software,Medium,Jordan Lee,Resolved,24,18.43,Yes,No
+TKT-10095,2026-05-25 23:01:00,2026-05-26 06:22:00,VPN,Low,Parker Thomas,Resolved,48,7.35,Yes,No
+TKT-10017,2026-05-03 00:03:00,2026-05-03 03:31:48,Network,High,Avery Wilson,Resolved,8,3.48,Yes,No
+TKT-10049,2026-02-15 23:25:00,2026-02-16 10:22:36,Network,High,Riley Johnson,Escalated,8,10.96,No,Yes
+TKT-10589,2026-05-19 14:19:00,2026-05-19 19:14:12,Hardware,Medium,Avery Wilson,Resolved,24,4.92,Yes,No
+TKT-10124,2026-02-27 19:58:00,2026-02-28 16:33:24,Hardware,Medium,Morgan Davis,Resolved,24,20.59,Yes,No
+TKT-10460,2026-01-22 16:26:00,2026-01-23 01:22:24,Software,Medium,Morgan Davis,Resolved,24,8.94,Yes,No
+TKT-10868,2026-05-03 02:13:00,2026-05-03 07:25:00,Account Access,Low,Cameron Moore,Resolved,48,5.2,Yes,No
+TKT-11077,2026-03-26 13:28:00,2026-03-26 22:20:48,Network,High,Jordan Lee,Resolved,8,8.88,No,No
+TKT-10408,2026-05-09 09:43:00,2026-05-09 13:42:24,Account Access,Low,Taylor Smith,Closed,48,3.99,Yes,No
+TKT-11089,2026-03-06 08:33:00,2026-03-06 12:43:48,Account Access,High,Jordan Lee,Resolved,8,4.18,Yes,No
+TKT-10783,2026-03-02 01:19:00,2026-03-02 17:41:48,Software,Low,Taylor Smith,Resolved,48,16.38,Yes,No
+TKT-10407,2026-06-16 07:33:00,2026-06-16 18:46:12,Network,Medium,Riley Johnson,Resolved,24,11.22,Yes,No
+TKT-11032,2026-06-27 22:56:00,2026-06-28 04:15:48,Network,Medium,Riley Johnson,Escalated,24,5.33,Yes,Yes
+TKT-10550,2026-06-23 01:10:00,2026-06-23 09:58:00,Software,High,Avery Wilson,Escalated,8,8.8,No,Yes
+TKT-10472,2026-05-24 02:55:00,2026-05-24 05:14:48,Account Access,Medium,Avery Wilson,Closed,24,2.33,Yes,No
+TKT-10119,2026-02-08 22:31:00,2026-02-09 02:35:48,Network,High,Cameron Moore,Closed,8,4.08,Yes,No
+TKT-10448,2026-05-03 23:17:00,2026-05-04 00:35:36,Account Access,Medium,Riley Johnson,Resolved,24,1.31,Yes,No
+TKT-10063,2026-06-08 05:08:00,2026-06-08 17:37:24,Email,Medium,Casey Brown,Escalated,24,12.49,Yes,Yes
+TKT-11223,2026-04-05 23:52:00,2026-04-06 00:55:36,VPN,Low,Morgan Davis,Resolved,48,1.06,Yes,No
+TKT-10228,2026-05-01 21:49:00,2026-05-02 05:03:24,VPN,High,Jordan Lee,Resolved,8,7.24,Yes,No
+TKT-10992,2026-03-15 19:07:00,2026-03-16 20:40:36,Hardware,High,Cameron Moore,Closed,8,25.56,No,No
+TKT-10505,2026-01-05 13:42:00,2026-01-06 17:57:00,Hardware,High,Casey Brown,Resolved,8,28.25,No,No
+TKT-11191,2026-04-25 13:46:00,2026-04-26 22:57:24,Network,Low,Parker Thomas,Escalated,48,33.19,Yes,Yes
+TKT-10986,2026-01-07 19:37:00,2026-01-08 18:12:24,Hardware,Medium,Riley Johnson,Closed,24,22.59,Yes,No
+TKT-10455,2026-04-04 17:48:00,2026-04-04 21:35:24,Email,Medium,Casey Brown,Closed,24,3.79,Yes,No
+TKT-10490,2026-01-24 19:48:00,2026-01-25 20:19:48,Software,Low,Taylor Smith,Resolved,48,24.53,Yes,No
+TKT-10209,2026-04-14 22:53:00,2026-04-15 16:59:00,Software,Medium,Jordan Lee,Resolved,24,18.1,Yes,No
+TKT-10803,2026-03-20 00:48:00,2026-03-20 18:44:24,Hardware,Low,Avery Wilson,Closed,48,17.94,Yes,No
+TKT-10161,2026-01-17 01:42:00,2026-01-17 06:17:24,Software,Low,Cameron Moore,Resolved,48,4.59,Yes,No
+TKT-11168,2026-04-27 18:18:00,2026-04-27 21:04:12,Hardware,Medium,Riley Johnson,Resolved,24,2.77,Yes,No
+TKT-10195,2026-06-01 19:26:00,2026-06-02 04:51:12,Email,High,Jordan Lee,Escalated,8,9.42,No,Yes
+TKT-10565,2026-04-11 15:55:00,2026-04-11 21:22:00,Account Access,Medium,Taylor Smith,Resolved,24,5.45,Yes,No
+TKT-10734,2026-06-18 23:35:00,2026-06-19 23:48:48,Software,Low,Cameron Moore,Closed,48,24.23,Yes,No
+TKT-10722,2026-01-09 14:58:00,2026-01-10 09:33:24,Network,Medium,Taylor Smith,Resolved,24,18.59,Yes,No
+TKT-11062,2026-03-10 11:42:00,2026-03-10 13:15:36,Software,Medium,Jordan Lee,Resolved,24,1.56,Yes,No
+TKT-10016,2026-03-30 01:24:00,2026-03-30 17:02:24,Network,Medium,Parker Thomas,Closed,24,15.64,Yes,No
+TKT-10667,2026-05-14 23:41:00,2026-05-15 05:09:12,Software,High,Jordan Lee,Resolved,8,5.47,Yes,No
+TKT-10857,2026-03-13 14:34:00,2026-03-14 11:09:24,Software,Low,Avery Wilson,Closed,48,20.59,Yes,No
+TKT-10020,2026-01-29 20:50:00,2026-01-29 23:47:36,VPN,High,Avery Wilson,Resolved,8,2.96,Yes,No
+TKT-10818,2026-04-19 08:18:00,2026-04-19 23:49:48,Software,Medium,Parker Thomas,Resolved,24,15.53,Yes,No
+TKT-10564,2026-03-28 11:26:00,2026-03-28 13:29:00,Hardware,Low,Taylor Smith,Escalated,48,2.05,Yes,Yes
+TKT-10916,2026-01-03 21:49:00,2026-01-03 23:17:12,Account Access,Critical,Parker Thomas,Resolved,4,1.47,Yes,No
+TKT-10009,2026-02-08 10:46:00,2026-02-08 16:05:48,Account Access,Low,Avery Wilson,Closed,48,5.33,Yes,No
+TKT-10715,2026-03-05 12:47:00,2026-03-06 04:09:12,Network,High,Casey Brown,Resolved,8,15.37,No,No
+TKT-10123,2026-05-23 18:57:00,2026-05-23 21:06:36,VPN,Low,Cameron Moore,Resolved,48,2.16,Yes,No
+TKT-10456,2026-05-23 22:42:00,2026-05-24 04:40:48,Account Access,Low,Taylor Smith,Resolved,48,5.98,Yes,No
+TKT-11017,2026-04-06 07:45:00,2026-04-06 10:22:12,Software,High,Jordan Lee,Resolved,8,2.62,Yes,No
+TKT-10491,2026-04-15 08:23:00,2026-04-15 11:43:24,Account Access,Low,Casey Brown,Closed,48,3.34,Yes,No
+TKT-10516,2026-03-14 09:06:00,2026-03-15 17:39:36,Network,Low,Avery Wilson,Resolved,48,32.56,Yes,No
+TKT-10205,2026-03-16 16:19:00,2026-03-17 04:49:00,Network,Low,Casey Brown,Resolved,48,12.5,Yes,No
+TKT-10631,2026-06-03 11:52:00,2026-06-04 00:43:36,Network,High,Riley Johnson,Closed,8,12.86,No,No
+TKT-10233,2026-03-08 11:39:00,2026-03-08 15:29:24,Software,Medium,Taylor Smith,Resolved,24,3.84,Yes,No
+TKT-11184,2026-06-18 09:43:00,2026-06-18 12:06:24,Account Access,Critical,Parker Thomas,Resolved,4,2.39,Yes,No
+TKT-10773,2026-06-05 21:12:00,2026-06-06 16:46:12,Hardware,Medium,Cameron Moore,Resolved,24,19.57,Yes,No
+TKT-10481,2026-03-28 12:43:00,2026-03-28 22:47:48,Network,High,Jordan Lee,Resolved,8,10.08,No,No
+TKT-10758,2026-02-10 05:38:00,2026-02-10 07:25:24,Network,Low,Jordan Lee,Resolved,48,1.79,Yes,No
+TKT-10940,2026-05-19 07:53:00,2026-05-19 10:42:12,Network,High,Avery Wilson,Resolved,8,2.82,Yes,No
+TKT-10271,2026-03-07 07:17:00,2026-03-07 14:27:12,Network,Medium,Jordan Lee,Resolved,24,7.17,Yes,No
+TKT-11105,2026-02-21 16:43:00,2026-02-22 05:38:12,Network,Medium,Parker Thomas,Resolved,24,12.92,Yes,No
+TKT-10972,2026-05-01 03:02:00,2026-05-01 16:59:00,Account Access,Medium,Avery Wilson,Resolved,24,13.95,Yes,No
+TKT-10337,2026-01-12 05:48:00,2026-01-12 13:52:48,Network,Low,Casey Brown,Resolved,48,8.08,Yes,No
+TKT-10111,2026-06-30 02:23:00,2026-06-30 07:12:12,Network,High,Riley Johnson,Resolved,8,4.82,Yes,No
+TKT-10521,2026-02-21 00:31:00,2026-02-21 09:10:36,Email,Low,Taylor Smith,Resolved,48,8.66,Yes,No
+TKT-11216,2026-03-06 03:05:00,2026-03-06 05:06:48,Software,Critical,Taylor Smith,Resolved,4,2.03,Yes,No
+TKT-10957,2026-01-10 22:43:00,2026-01-11 18:37:36,Software,Low,Casey Brown,Resolved,48,19.91,Yes,No
+TKT-10871,2026-05-04 19:24:00,2026-05-05 11:16:12,Hardware,Medium,Jordan Lee,Closed,24,15.87,Yes,No
+TKT-10583,2026-06-16 12:03:00,2026-06-17 00:03:36,Network,Medium,Parker Thomas,Resolved,24,12.01,Yes,No
+TKT-10206,2026-05-10 01:00:00,2026-05-10 16:19:48,Software,Low,Taylor Smith,Resolved,48,15.33,Yes,No
+TKT-10712,2026-04-23 20:49:00,2026-04-24 00:28:00,Hardware,High,Jordan Lee,Resolved,8,3.65,Yes,No
+TKT-11203,2026-03-13 22:01:00,2026-03-14 01:47:12,Email,Low,Jordan Lee,Resolved,48,3.77,Yes,No
+TKT-11050,2026-01-13 20:17:00,2026-01-13 21:58:24,Network,High,Morgan Davis,Resolved,8,1.69,Yes,No
+TKT-10269,2026-04-26 11:58:00,2026-04-27 05:01:00,Hardware,Medium,Cameron Moore,Resolved,24,17.05,Yes,No
+TKT-10611,2026-03-07 22:36:00,2026-03-08 04:40:48,Email,Medium,Riley Johnson,Resolved,24,6.08,Yes,No
+TKT-10045,2026-04-01 23:23:00,2026-04-02 03:13:24,Account Access,High,Parker Thomas,Closed,8,3.84,Yes,No
+TKT-10153,2026-04-01 03:12:00,2026-04-01 17:23:24,Hardware,Medium,Avery Wilson,Resolved,24,14.19,Yes,No
+TKT-10913,2026-01-04 15:08:00,2026-01-04 15:59:00,Account Access,Critical,Cameron Moore,Resolved,4,0.85,Yes,No
+TKT-10534,2026-03-15 20:24:00,2026-03-16 03:26:24,Account Access,Medium,Parker Thomas,Closed,24,7.04,Yes,No
+TKT-10238,2026-05-02 04:13:00,2026-05-02 17:58:36,Software,High,Morgan Davis,Resolved,8,13.76,No,No
+TKT-10919,2026-05-11 02:03:00,2026-05-11 12:32:24,VPN,Medium,Cameron Moore,Resolved,24,10.49,Yes,No
+TKT-10302,2026-02-09 00:00:00,2026-02-09 04:45:36,Software,Medium,Jordan Lee,Resolved,24,4.76,Yes,No
+TKT-10723,2026-04-26 19:07:00,2026-04-26 21:44:48,VPN,Medium,,Closed,24,2.63,Yes,No
+TKT-10418,2026-05-19 22:09:00,2026-05-21 17:44:24,Hardware,Medium,Avery Wilson,Resolved,24,43.59,No,No
+TKT-11237,2026-03-30 22:40:00,2026-03-31 05:39:24,Account Access,High,Cameron Moore,Resolved,8,6.99,Yes,No
+TKT-10826,2026-04-24 18:59:00,2026-04-24 21:56:36,Hardware,Critical,Riley Johnson,Resolved,4,2.96,Yes,No
+TKT-10971,2026-04-15 14:39:00,2026-04-15 23:08:24,Network,High,Jordan Lee,Resolved,8,8.49,No,No
+TKT-10440,2026-06-10 11:14:00,2026-06-10 14:52:24,Hardware,Low,Taylor Smith,Resolved,48,3.64,Yes,No
+TKT-10728,2026-03-07 08:10:00,2026-03-07 21:10:36,Hardware,Medium,Morgan Davis,Resolved,24,13.01,Yes,No
+TKT-10912,2026-03-02 04:28:00,2026-03-03 13:05:12,Hardware,Low,Casey Brown,Resolved,48,32.62,Yes,No
+TKT-10741,2026-01-28 01:34:00,2026-01-28 17:08:12,Hardware,Medium,Riley Johnson,Resolved,24,15.57,Yes,No
+TKT-10084,2026-01-13 05:59:00,2026-01-14 09:29:36,Hardware,High,Jordan Lee,Resolved,8,27.51,No,No
+TKT-11194,2026-02-22 21:37:00,2026-02-23 04:11:12,Network,Medium,Casey Brown,Resolved,24,6.57,Yes,No
+TKT-10411,2026-05-05 22:26:00,2026-05-06 04:33:48,Network,Critical,Riley Johnson,Escalated,4,6.13,No,Yes
+TKT-10373,2026-03-09 10:01:00,2026-03-09 11:43:36,VPN,Medium,Taylor Smith,Resolved,24,1.71,Yes,No
+TKT-10012,2026-06-30 09:26:00,2026-07-01 09:57:48,Network,Medium,Casey Brown,Escalated,24,24.53,No,Yes
+TKT-11000,2026-06-13 19:38:00,2026-06-14 14:56:36,Hardware,Medium,Casey Brown,Resolved,24,19.31,Yes,No
+TKT-11155,2026-05-31 15:44:00,2026-05-31 19:32:36,Account Access,Low,Morgan Davis,Resolved,48,3.81,Yes,No
+TKT-10391,2026-03-24 04:18:00,2026-03-24 07:56:24,Account Access,Medium,Jordan Lee,Resolved,24,3.64,Yes,No
+TKT-11244,2026-04-02 09:27:00,2026-04-02 20:00:00,Hardware,Low,Cameron Moore,Resolved,48,10.55,Yes,No
+TKT-11222,2026-01-17 00:14:00,2026-01-18 09:30:12,Network,Low,Jordan Lee,Resolved,48,33.27,Yes,No
+TKT-11108,2026-01-18 04:45:00,2026-01-18 05:09:00,Network,High,Taylor Smith,Closed,8,0.4,Yes,No
+TKT-10724,2026-03-06 00:00:00,2026-03-06 05:52:48,Account Access,Low,Casey Brown,Resolved,48,5.88,Yes,No
+TKT-10263,2026-01-03 22:28:00,2026-01-04 12:37:00,Account Access,Low,Cameron Moore,Closed,48,14.15,Yes,No
+TKT-10877,2026-01-14 13:45:00,2026-01-15 00:16:12,Account Access,Medium,Jordan Lee,Resolved,24,10.52,Yes,No
+TKT-10650,2026-04-11 17:32:00,2026-04-11 21:59:00,Account Access,Medium,Riley Johnson,Resolved,24,4.45,Yes,No
+TKT-10705,2026-01-07 23:00:00,2026-01-08 16:28:48,Software,Low,Parker Thomas,Resolved,48,17.48,Yes,No
+TKT-10876,2026-06-03 01:30:00,2026-06-03 15:07:48,Software,Medium,Morgan Davis,Resolved,24,13.63,Yes,No
+TKT-10372,2026-03-26 08:15:00,2026-03-26 10:04:48,Account Access,High,Cameron Moore,Resolved,8,1.83,Yes,No
+TKT-10999,2026-01-15 07:59:00,2026-01-15 08:47:36,Account Access,High,Avery Wilson,Resolved,8,0.81,Yes,No
+TKT-10122,2026-01-18 05:00:00,2026-01-18 11:06:00,Software,Low,Riley Johnson,Resolved,48,6.1,Yes,No
+TKT-11051,2026-02-23 00:40:00,2026-02-23 05:25:00,Account Access,High,Riley Johnson,Resolved,8,4.75,Yes,No
+TKT-10632,2026-03-11 22:35:00,2026-03-12 11:42:48,Software,Medium,Cameron Moore,Resolved,24,13.13,Yes,No
+TKT-10508,2026-05-31 14:26:00,2026-06-01 07:00:12,Network,Medium,Casey Brown,Resolved,24,16.57,Yes,No
+TKT-10587,2026-03-08 12:05:00,2026-03-08 16:08:36,Account Access,Medium,Avery Wilson,Resolved,24,4.06,Yes,No
+TKT-11201,2026-06-02 02:57:00,2026-06-02 08:40:48,Account Access,Critical,Casey Brown,Resolved,4,5.73,No,No
+TKT-10028,2026-05-19 13:21:00,2026-05-19 18:00:00,Hardware,Low,Avery Wilson,Resolved,48,4.65,Yes,No
+TKT-10482,2026-04-15 06:21:00,2026-04-15 16:43:48,Email,Low,Avery Wilson,Resolved,48,10.38,Yes,No
+TKT-10600,2026-05-09 20:53:00,2026-05-10 07:27:48,Hardware,High,Morgan Davis,Resolved,8,10.58,No,No
+TKT-10766,2026-01-09 04:58:00,2026-01-09 19:56:48,Account Access,Low,Riley Johnson,Resolved,48,14.98,Yes,No
+TKT-10113,2026-06-07 02:15:00,2026-06-07 04:59:24,Software,Medium,Casey Brown,Resolved,24,2.74,Yes,No
+TKT-11008,2026-06-28 10:20:00,2026-06-28 11:04:24,Email,Low,Casey Brown,Resolved,48,0.74,Yes,No
+TKT-10495,2026-05-03 18:28:00,2026-05-03 21:05:48,VPN,Medium,Cameron Moore,Resolved,24,2.63,Yes,No
+TKT-10485,2026-01-26 11:32:00,2026-01-26 18:45:12,Email,Low,Casey Brown,Resolved,48,7.22,Yes,No
+TKT-10262,2026-03-25 01:01:00,2026-03-25 03:04:36,Network,High,Jordan Lee,Resolved,8,2.06,Yes,No
+TKT-10763,2026-03-04 13:08:00,2026-03-04 17:48:12,VPN,Critical,Parker Thomas,Resolved,4,4.67,No,No
+TKT-11127,2026-06-14 09:37:00,2026-06-14 12:58:00,Account Access,Medium,Riley Johnson,Resolved,24,3.35,Yes,No
+TKT-10403,2026-04-11 07:06:00,2026-04-11 18:43:48,Network,Medium,Morgan Davis,Resolved,24,11.63,Yes,No
+TKT-10623,2026-03-20 12:06:00,2026-03-20 16:03:00,VPN,Critical,Taylor Smith,Closed,4,3.95,Yes,No
+TKT-11174,2026-04-14 06:16:00,2026-04-14 12:46:00,Account Access,Medium,Casey Brown,Resolved,24,6.5,Yes,No
+TKT-10543,2026-06-13 18:42:00,2026-06-13 23:16:12,Account Access,Low,Morgan Davis,Closed,48,4.57,Yes,No
+TKT-10214,2026-05-19 00:46:00,2026-05-20 08:20:48,Hardware,Medium,Cameron Moore,Escalated,24,31.58,No,Yes
+TKT-10070,2026-06-16 17:49:00,2026-06-17 16:19:00,Hardware,Medium,Morgan Davis,Closed,24,22.5,Yes,No
+TKT-10880,2026-03-03 12:12:00,2026-03-03 16:01:48,Network,Medium,Jordan Lee,Resolved,24,3.83,Yes,No
+TKT-10933,2026-01-20 18:56:00,2026-01-20 20:58:24,Email,Medium,Taylor Smith,Resolved,24,2.04,Yes,No
+TKT-10395,2026-02-16 15:30:00,2026-02-17 09:13:12,Hardware,Low,Morgan Davis,Closed,48,17.72,Yes,No
+TKT-10295,2026-06-12 21:53:00,2026-06-13 00:19:24,Email,High,Parker Thomas,Closed,8,2.44,Yes,No
+TKT-10174,2026-05-31 03:23:00,2026-05-31 09:13:24,VPN,Low,Parker Thomas,Resolved,48,5.84,Yes,No
+TKT-10653,2026-04-09 01:34:00,2026-04-09 04:49:36,Account Access,Low,Cameron Moore,Escalated,48,3.26,Yes,Yes
+TKT-10841,2026-02-12 09:26:00,2026-02-12 20:09:48,VPN,Medium,Cameron Moore,Resolved,24,10.73,Yes,No
+TKT-10260,2026-04-06 04:42:00,2026-04-06 11:51:00,Account Access,High,Parker Thomas,Resolved,8,7.15,Yes,No
+TKT-10107,2026-06-05 07:25:00,2026-06-05 16:18:24,Hardware,Medium,Casey Brown,Resolved,24,8.89,Yes,No
+TKT-11110,2026-05-02 02:00:00,2026-05-02 03:41:24,VPN,Critical,Cameron Moore,Resolved,4,1.69,Yes,No
+TKT-10428,2026-03-07 17:39:00,2026-03-07 21:44:24,Email,Medium,Morgan Davis,Resolved,24,4.09,Yes,No
+TKT-10166,2026-02-06 14:56:00,2026-02-07 07:15:48,Software,Medium,Cameron Moore,Resolved,24,16.33,Yes,No
+TKT-11134,2026-04-18 14:18:00,2026-04-19 02:39:36,Software,Low,Jordan Lee,Resolved,48,12.36,Yes,No
+TKT-10162,2026-01-07 03:52:00,2026-01-07 08:59:48,Network,Low,Parker Thomas,Closed,48,5.13,Yes,No
+TKT-10217,2026-04-25 20:19:00,2026-04-26 02:01:00,Account Access,Low,Avery Wilson,Resolved,48,5.7,Yes,No
+TKT-10744,2026-03-10 01:32:00,2026-03-10 03:41:00,Network,Medium,Parker Thomas,Resolved,24,2.15,Yes,No
+TKT-10029,2026-01-05 00:31:00,2026-01-05 09:26:12,Software,High,Morgan Davis,Resolved,8,8.92,No,No
+TKT-10771,2026-02-12 11:32:00,2026-02-12 12:15:48,Software,Critical,Cameron Moore,Resolved,4,0.73,Yes,No
+TKT-10366,2026-01-16 13:18:00,2026-01-16 17:43:12,Hardware,Low,Casey Brown,Resolved,48,4.42,Yes,No
+TKT-10610,2026-06-14 08:15:00,2026-06-14 23:06:36,Network,Critical,Casey Brown,Escalated,4,14.86,No,Yes
+TKT-11013,2026-04-26 05:01:00,2026-04-26 07:59:12,VPN,High,Jordan Lee,Closed,8,2.97,Yes,No
+TKT-11102,2026-01-27 02:51:00,2026-01-27 09:49:12,VPN,Low,Casey Brown,Closed,48,6.97,Yes,No
+TKT-11236,2026-05-13 14:31:00,2026-05-13 17:22:36,Hardware,Medium,Jordan Lee,Resolved,24,2.86,Yes,No
+TKT-10409,2026-05-14 21:39:00,2026-05-14 23:05:24,Account Access,Low,Parker Thomas,Resolved,48,1.44,Yes,No
+TKT-10510,2026-01-19 20:01:00,2026-01-19 23:50:48,Account Access,Medium,Jordan Lee,Resolved,24,3.83,Yes,No
+TKT-10651,2026-05-09 07:34:00,2026-05-10 13:10:00,Network,Low,Morgan Davis,Resolved,48,29.6,Yes,No
+TKT-10997,2026-03-30 12:56:00,2026-03-30 17:21:12,Software,High,Cameron Moore,Resolved,8,4.42,Yes,No
+TKT-10467,2026-03-16 22:55:00,2026-03-17 04:47:48,Software,Low,Morgan Davis,Resolved,48,5.88,Yes,No
+TKT-10571,2026-06-10 05:09:00,2026-06-10 11:01:12,VPN,Medium,Jordan Lee,Closed,24,5.87,Yes,No
+TKT-10035,2026-04-22 06:45:00,2026-04-22 12:14:24,Network,Medium,Jordan Lee,Closed,24,5.49,Yes,No
+TKT-10367,2026-03-02 01:01:00,2026-03-03 02:05:12,Network,Medium,Taylor Smith,Escalated,24,25.07,No,Yes
+TKT-10402,2026-04-22 16:51:00,2026-04-23 00:33:36,Email,Medium,Parker Thomas,Resolved,24,7.71,Yes,No
+TKT-10730,2026-03-14 08:11:00,2026-03-14 11:26:36,Email,Medium,Jordan Lee,Closed,24,3.26,Yes,No
+TKT-10405,2026-01-24 01:11:00,2026-01-24 09:20:00,Account Access,Medium,Jordan Lee,Closed,24,8.15,Yes,No
+TKT-11054,2026-04-02 14:56:00,2026-04-02 22:27:48,Hardware,Medium,Morgan Davis,Resolved,24,7.53,Yes,No
+TKT-11045,2026-01-06 04:10:00,2026-01-06 11:25:00,Network,Medium,Jordan Lee,Resolved,24,7.25,Yes,No
+TKT-11101,2026-04-24 14:41:00,2026-04-24 16:51:12,Software,High,Avery Wilson,Resolved,8,2.17,Yes,No
+TKT-11087,2026-05-03 23:35:00,2026-05-04 04:01:24,Email,Medium,Morgan Davis,Closed,24,4.44,Yes,No
+TKT-10636,2026-06-07 05:13:00,2026-06-07 07:49:00,Email,High,Riley Johnson,Resolved,8,2.6,Yes,No
+TKT-10539,2026-02-08 08:28:00,2026-02-08 15:59:48,Account Access,Medium,Parker Thomas,Resolved,24,7.53,Yes,No
+TKT-10529,2026-06-10 14:25:00,2026-06-10 21:04:36,Hardware,Medium,Avery Wilson,Resolved,24,6.66,Yes,No
+TKT-10807,2026-05-04 23:11:00,2026-05-05 11:49:24,Software,Low,Parker Thomas,Resolved,48,12.64,Yes,No
+TKT-10452,2026-03-23 03:41:00,2026-03-23 16:45:48,Hardware,Low,Avery Wilson,Resolved,48,13.08,Yes,No
+TKT-10706,2026-01-12 16:44:00,2026-01-13 05:12:12,Hardware,High,Morgan Davis,Escalated,8,12.47,No,Yes
+TKT-10981,2026-03-29 18:19:00,2026-03-30 08:29:12,Account Access,Medium,Jordan Lee,Closed,24,14.17,Yes,No
+TKT-10006,2026-03-25 13:59:00,2026-03-26 04:29:36,VPN,High,Cameron Moore,Resolved,8,14.51,No,No
+TKT-10655,2026-03-21 02:29:00,2026-03-21 16:32:36,Hardware,Medium,Morgan Davis,Resolved,24,14.06,Yes,No
+TKT-10908,2026-06-06 10:26:00,2026-06-06 15:16:24,Network,High,Casey Brown,Resolved,8,4.84,Yes,No
+TKT-10568,2026-06-25 02:39:00,2026-06-25 08:30:00,Hardware,High,Parker Thomas,Resolved,8,5.85,Yes,No
+TKT-10507,2026-03-24 06:55:00,2026-03-24 09:33:24,Account Access,High,Riley Johnson,Closed,8,2.64,Yes,No
+TKT-10143,2026-05-19 06:35:00,2026-05-20 05:50:00,Network,Low,Jordan Lee,Closed,48,23.25,Yes,No
+TKT-10952,2026-05-25 12:11:00,2026-05-25 17:46:24,Hardware,Low,Parker Thomas,Closed,48,5.59,Yes,No
+TKT-10393,2026-01-11 20:31:00,2026-01-12 05:07:36,VPN,Medium,Parker Thomas,Resolved,24,8.61,Yes,No
+TKT-10383,2026-06-29 06:35:00,2026-06-29 11:08:36,Network,Medium,Casey Brown,Resolved,24,4.56,Yes,No
+TKT-10299,2026-03-04 21:24:00,2026-03-05 13:00:36,Network,Medium,Jordan Lee,Resolved,24,15.61,Yes,No
+TKT-10192,2026-03-26 19:06:00,2026-03-27 16:46:48,Network,Medium,Avery Wilson,Closed,24,21.68,Yes,No
+TKT-10359,2026-01-27 09:04:00,2026-01-28 06:14:48,Hardware,Medium,Avery Wilson,Resolved,24,21.18,Yes,No
+TKT-10200,2026-06-26 10:58:00,2026-06-27 08:44:48,VPN,High,Taylor Smith,Escalated,8,21.78,No,Yes
+TKT-10831,2026-03-02 16:20:00,2026-03-03 15:00:12,Hardware,Low,Avery Wilson,Resolved,48,22.67,Yes,No
+TKT-11150,2026-06-22 12:20:00,2026-06-22 19:40:24,Network,Medium,Avery Wilson,Closed,24,7.34,Yes,No
+TKT-10947,2026-03-31 07:48:00,2026-04-01 09:55:48,Hardware,Medium,Parker Thomas,Resolved,24,26.13,No,No
+TKT-10304,2026-05-04 19:09:00,2026-05-05 19:00:00,Network,Medium,Casey Brown,Resolved,24,23.85,Yes,No
+TKT-11035,2026-03-12 02:57:00,2026-03-12 12:21:36,Software,Medium,Jordan Lee,Resolved,24,9.41,Yes,No
+TKT-11006,2026-02-08 17:24:00,2026-02-09 00:52:12,Network,High,Jordan Lee,Closed,8,7.47,Yes,No
+TKT-10699,2026-01-17 12:09:00,2026-01-17 13:10:48,VPN,Medium,Avery Wilson,Closed,24,1.03,Yes,No
+TKT-11209,2026-03-15 00:40:00,2026-03-15 05:47:12,Email,High,Parker Thomas,Resolved,8,5.12,Yes,No
+TKT-10424,2026-06-28 22:26:00,2026-06-29 01:32:00,Account Access,Medium,Cameron Moore,Resolved,24,3.1,Yes,No
+TKT-10369,2026-01-22 09:06:00,2026-01-22 13:16:48,Network,High,Casey Brown,Resolved,8,4.18,Yes,No
+TKT-10754,2026-04-12 23:37:00,2026-04-13 13:08:48,Software,Medium,Taylor Smith,Resolved,24,13.53,Yes,No
+TKT-10833,2026-06-26 01:06:00,2026-06-26 13:03:00,Network,Low,Cameron Moore,Resolved,48,11.95,Yes,No
+TKT-10441,2026-03-02 08:16:00,2026-03-02 21:47:48,Network,Medium,Avery Wilson,Resolved,24,13.53,Yes,No
+TKT-10419,2026-05-04 23:27:00,2026-05-05 07:45:00,VPN,Low,Riley Johnson,Resolved,48,8.3,Yes,No
+TKT-10444,2026-06-28 14:07:00,2026-06-28 21:28:36,Network,Medium,Parker Thomas,Resolved,24,7.36,Yes,No
+TKT-10549,2026-06-02 03:37:00,2026-06-03 00:16:00,Hardware,Medium,Parker Thomas,Resolved,24,20.65,Yes,No
+TKT-10788,2026-04-26 14:23:00,2026-04-27 00:14:36,Account Access,Medium,Morgan Davis,Closed,24,9.86,Yes,No
+TKT-10268,2026-05-18 07:51:00,2026-05-18 14:45:00,Network,Medium,Taylor Smith,Closed,24,6.9,Yes,No
+TKT-10979,2026-01-16 05:27:00,2026-01-16 10:48:00,Account Access,Low,Taylor Smith,Resolved,48,5.35,Yes,No
+TKT-10755,2026-02-22 15:53:00,2026-02-22 16:37:24,Account Access,Medium,Casey Brown,Resolved,24,0.74,Yes,No
+TKT-10241,2026-01-19 11:05:00,2026-01-19 14:40:24,Account Access,Medium,Morgan Davis,Resolved,24,3.59,Yes,No
+TKT-10660,2026-06-23 22:49:00,2026-06-24 01:24:24,Software,High,Casey Brown,Resolved,8,2.59,Yes,No
+TKT-10291,2026-03-07 02:24:00,2026-03-08 10:46:48,Network,Medium,Jordan Lee,Resolved,24,32.38,No,No
+TKT-10812,2026-01-29 01:54:00,2026-01-29 18:33:00,Hardware,Medium,Taylor Smith,Resolved,24,16.65,Yes,No
+TKT-10058,2026-03-23 00:56:00,2026-03-23 12:29:00,Hardware,Medium,Morgan Davis,Closed,24,11.55,Yes,No
+TKT-10145,2026-03-28 16:55:00,2026-03-28 18:10:00,Account Access,Critical,Riley Johnson,Closed,4,1.25,Yes,No
+TKT-10810,2026-03-25 02:20:00,2026-03-25 06:29:36,Account Access,Low,Cameron Moore,Resolved,48,4.16,Yes,No
+TKT-10535,2026-04-02 04:58:00,2026-04-02 06:20:12,Email,High,Parker Thomas,Closed,8,1.37,Yes,No
+TKT-10368,2026-05-14 12:25:00,2026-05-14 19:25:36,Software,Critical,Casey Brown,Escalated,4,7.01,No,Yes
+TKT-11177,2026-05-28 09:51:00,2026-05-28 20:04:12,Network,Medium,Avery Wilson,Resolved,24,10.22,Yes,No
+TKT-10522,2026-01-04 02:54:00,2026-01-04 15:46:12,Hardware,Low,Cameron Moore,Closed,48,12.87,Yes,No
+TKT-10410,2026-06-26 20:45:00,2026-06-27 01:34:48,Hardware,Medium,Casey Brown,Resolved,24,4.83,Yes,No
+TKT-11157,2026-06-22 23:12:00,2026-06-23 09:50:24,Software,High,Cameron Moore,Escalated,8,10.64,No,Yes
+TKT-10056,2026-02-16 17:23:00,2026-02-17 01:49:24,Network,Medium,Parker Thomas,Resolved,24,8.44,Yes,No
+TKT-11147,2026-05-08 16:41:00,2026-05-08 19:09:48,VPN,High,Casey Brown,Closed,8,2.48,Yes,No
+TKT-10707,2026-04-05 13:23:00,2026-04-05 19:21:48,Network,Medium,Avery Wilson,Resolved,24,5.98,Yes,No
+TKT-11057,2026-05-05 15:18:00,2026-05-06 03:15:00,Hardware,Low,Riley Johnson,Closed,48,11.95,Yes,No
+TKT-10002,2026-04-13 07:47:00,2026-04-14 05:26:00,Hardware,Medium,Parker Thomas,Resolved,24,21.65,Yes,No
+TKT-10598,2026-06-01 20:54:00,2026-06-01 22:47:24,VPN,High,Parker Thomas,Closed,8,1.89,Yes,No
+TKT-10189,2026-04-07 03:42:00,2026-04-07 15:56:24,Email,Low,Morgan Davis,Closed,48,12.24,Yes,No
+TKT-11172,2026-06-22 07:46:00,2026-06-22 10:06:24,Account Access,Medium,Jordan Lee,Closed,24,2.34,Yes,No
+TKT-10492,2026-01-03 17:00:00,2026-01-04 00:21:00,Email,Medium,Cameron Moore,Escalated,24,7.35,Yes,Yes
+TKT-10907,2026-05-10 15:21:00,2026-05-10 19:44:24,Hardware,Critical,Cameron Moore,Resolved,4,4.39,No,No
+TKT-10965,2026-02-06 21:18:00,2026-02-07 13:06:00,Hardware,Medium,Riley Johnson,Resolved,24,15.8,Yes,No
+TKT-10725,2026-01-04 02:40:00,2026-01-04 05:48:24,Email,Medium,Parker Thomas,Closed,24,3.14,Yes,No
+TKT-10635,2026-02-16 14:17:00,2026-02-17 17:53:00,Network,Low,Taylor Smith,Resolved,48,27.6,Yes,No
+TKT-11243,2026-05-29 16:30:00,2026-05-29 23:04:12,Account Access,Medium,Morgan Davis,Resolved,24,6.57,Yes,No
+TKT-10047,2026-03-28 08:15:00,2026-03-28 11:51:36,Account Access,Medium,Riley Johnson,Resolved,24,3.61,Yes,No
+TKT-10080,2026-04-18 15:55:00,2026-04-18 20:59:48,VPN,Critical,Parker Thomas,Closed,4,5.08,No,No
+TKT-10958,2026-06-17 18:00:00,2026-06-17 22:39:00,Software,Medium,Taylor Smith,Resolved,24,4.65,Yes,No
+TKT-10558,2026-06-15 07:09:00,2026-06-15 09:40:48,VPN,Medium,Taylor Smith,Closed,24,2.53,Yes,No
+TKT-11144,2026-06-24 13:15:00,2026-06-25 04:16:12,Network,High,Parker Thomas,Escalated,8,15.02,No,Yes
+TKT-10822,2026-02-11 10:03:00,2026-02-11 12:07:48,Email,Medium,Casey Brown,Resolved,24,2.08,Yes,No
+TKT-11065,2026-02-26 08:02:00,2026-02-26 11:04:24,Account Access,Medium,Casey Brown,Resolved,24,3.04,Yes,No
+TKT-11092,2026-04-07 09:11:00,2026-04-08 17:50:36,Hardware,Medium,Casey Brown,Closed,24,32.66,No,No
+TKT-10976,2026-03-11 12:57:00,2026-03-12 03:07:48,Network,Medium,Morgan Davis,Closed,24,14.18,Yes,No
+TKT-11225,2026-04-09 15:10:00,2026-04-10 06:04:36,Network,Low,Parker Thomas,Resolved,48,14.91,Yes,No
+TKT-10942,2026-06-18 15:08:00,2026-06-18 16:45:12,Account Access,Low,Casey Brown,Resolved,48,1.62,Yes,No
+TKT-10573,2026-03-07 12:08:00,2026-03-07 20:19:24,Hardware,Low,Casey Brown,Closed,48,8.19,Yes,No
+TKT-10749,2026-03-06 22:08:00,2026-03-07 20:35:36,Network,Medium,Parker Thomas,Resolved,24,22.46,Yes,No
+TKT-10462,2026-05-05 23:16:00,2026-05-06 03:43:36,Account Access,Medium,Morgan Davis,Closed,24,-4.46,Yes,No
+TKT-10738,2026-04-16 18:36:00,2026-04-16 22:40:48,Hardware,High,Taylor Smith,Resolved,8,4.08,Yes,No
+TKT-10434,2026-06-01 15:43:00,2026-06-02 01:51:24,Hardware,Medium,Avery Wilson,Resolved,24,10.14,Yes,No
+TKT-10023,2026-01-01 20:49:00,2026-01-02 04:23:48,Email,Medium,Parker Thomas,Resolved,24,7.58,Yes,No
+TKT-10837,2026-04-10 02:02:00,2026-04-10 06:14:36,Account Access,Medium,Cameron Moore,Closed,24,4.21,Yes,No
+TKT-10335,2026-06-17 16:05:00,2026-06-18 00:27:12,Account Access,High,Jordan Lee,Closed,8,8.37,No,No
+TKT-11133,2026-01-19 08:14:00,2026-01-19 12:36:48,Account Access,Medium,Jordan Lee,Resolved,24,4.38,Yes,No
+TKT-10855,2026-01-27 19:02:00,2026-01-27 20:27:48,Email,High,Parker Thomas,Resolved,8,1.43,Yes,No
+TKT-10259,2026-01-16 13:59:00,2026-01-16 22:16:24,Email,High,Parker Thomas,Resolved,8,8.29,No,No
+TKT-10595,2026-01-03 10:51:00,2026-01-03 14:37:12,VPN,Medium,Parker Thomas,Resolved,24,3.77,Yes,No
+TKT-10743,2026-04-10 19:13:00,2026-04-10 22:01:00,Account Access,High,Cameron Moore,Resolved,8,2.8,Yes,No
+TKT-11204,2026-01-26 19:08:00,2026-01-26 23:30:12,Network,Critical,Cameron Moore,Closed,4,4.37,No,No
+TKT-10265,2026-06-09 11:30:00,2026-06-10 02:49:48,Hardware,High,Riley Johnson,Escalated,8,15.33,No,Yes
+TKT-10769,2026-03-15 20:51:00,2026-03-16 06:45:36,Network,Low,Casey Brown,Escalated,48,9.91,Yes,Yes
+TKT-10861,2026-05-22 12:59:00,2026-05-23 00:28:24,Network,Critical,Parker Thomas,Resolved,4,11.49,No,No
+TKT-10604,2026-04-24 15:25:00,2026-04-24 23:53:48,Network,High,Riley Johnson,Escalated,8,8.48,No,Yes
+TKT-10364,2026-03-20 12:01:00,2026-03-20 14:37:00,Email,Medium,Cameron Moore,Resolved,24,2.6,Yes,No
+TKT-10547,2026-04-08 09:48:00,2026-04-08 18:45:00,Hardware,High,Avery Wilson,Escalated,8,8.95,No,Yes
+TKT-10618,2026-02-21 14:47:00,2026-02-21 19:00:48,Email,Medium,Riley Johnson,Resolved,24,4.23,Yes,No
+TKT-10902,2026-06-23 00:43:00,2026-06-23 13:29:48,Network,Low,Riley Johnson,Resolved,48,12.78,Yes,No
+TKT-10879,2026-05-30 07:32:00,2026-05-30 20:48:12,Network,High,Riley Johnson,Closed,8,13.27,No,No
+TKT-10922,2026-04-20 01:02:00,2026-04-20 06:39:48,Software,Medium,Taylor Smith,Resolved,24,5.63,Yes,No
+TKT-10234,2026-06-19 07:07:00,2026-06-19 10:48:24,Account Access,Critical,Taylor Smith,Resolved,4,3.69,Yes,No
+TKT-10301,2026-01-06 11:12:00,2026-01-06 13:24:36,Network,Medium,Parker Thomas,Resolved,24,2.21,Yes,No
+TKT-10320,2026-04-28 03:49:00,2026-04-28 16:19:36,Account Access,Medium,Avery Wilson,Closed,24,12.51,Yes,No
+TKT-10686,2026-02-09 14:53:00,2026-02-09 21:45:12,VPN,High,Avery Wilson,Resolved,8,6.87,Yes,No
+TKT-10710,2026-05-12 09:51:00,2026-05-13 06:50:24,Hardware,Medium,Morgan Davis,Closed,24,20.99,Yes,No
+TKT-10872,2026-05-07 07:35:00,2026-05-07 15:38:36,Software,Low,Cameron Moore,Resolved,48,8.06,Yes,No
+TKT-10092,2026-06-03 11:47:00,2026-06-03 16:01:24,VPN,Medium,Avery Wilson,Closed,24,4.24,Yes,No
+TKT-10021,2026-02-17 00:21:00,2026-02-17 10:36:36,Software,Medium,Jordan Lee,Resolved,24,10.26,Yes,No
+TKT-10443,2026-01-31 22:24:00,2026-02-01 01:28:48,Network,Medium,Parker Thomas,Resolved,24,3.08,Yes,No
+TKT-10275,2026-02-18 03:20:00,2026-02-18 15:57:48,Network,Medium,Jordan Lee,Resolved,24,12.63,Yes,No
+TKT-11096,2026-05-12 15:29:00,2026-05-12 19:03:48,,Low,Jordan Lee,Resolved,48,3.58,Yes,No
+TKT-10112,2026-01-09 08:14:00,2026-01-09 14:19:24,Email,Medium,Jordan Lee,Resolved,24,6.09,Yes,No
+TKT-11126,2026-02-24 21:47:00,2026-02-25 01:58:24,Network,High,Avery Wilson,Closed,8,4.19,Yes,No
+TKT-10949,2026-06-05 23:17:00,2026-06-06 05:50:36,Network,Medium,Avery Wilson,Resolved,24,6.56,Yes,No
+TKT-11171,2026-02-01 14:02:00,2026-02-02 00:25:24,Hardware,Medium,Parker Thomas,Escalated,24,10.39,Yes,Yes
+TKT-10027,2026-06-25 19:49:00,2026-06-26 00:22:00,Software,High,Taylor Smith,Escalated,8,4.55,Yes,Yes
+TKT-10887,2026-04-20 17:04:00,2026-04-20 21:38:12,VPN,Medium,Cameron Moore,Closed,24,4.57,Yes,No
+TKT-10658,2026-05-23 12:18:00,2026-05-23 13:05:24,Account Access,Low,Taylor Smith,Resolved,48,0.79,Yes,No
+TKT-10329,2026-02-26 07:43:00,2026-02-26 11:40:36,Network,High,Parker Thomas,Resolved,8,3.96,Yes,No
+TKT-11028,2026-02-09 14:50:00,2026-02-10 18:47:36,Network,Medium,Taylor Smith,Closed,24,27.96,No,No
+TKT-10796,2026-04-16 08:22:00,2026-04-16 12:32:48,Software,Medium,Parker Thomas,Resolved,24,4.18,Yes,No
+TKT-11111,2026-06-02 18:56:00,2026-06-03 00:49:24,Software,Low,Taylor Smith,Resolved,48,5.89,Yes,No
+TKT-10333,2026-05-01 14:19:00,2026-05-01 22:10:36,Account Access,Medium,Casey Brown,Closed,24,7.86,Yes,No
+TKT-10378,2026-03-19 17:52:00,2026-03-20 11:25:00,Hardware,High,Morgan Davis,Escalated,8,17.55,No,Yes
+TKT-10701,2026-03-12 07:53:00,2026-03-12 13:24:48,Account Access,Critical,Avery Wilson,Escalated,4,5.53,No,Yes
+TKT-10082,2026-02-04 01:15:00,2026-02-04 01:43:12,Email,Medium,Casey Brown,Resolved,24,0.47,Yes,No
+TKT-10576,2026-03-29 22:21:00,2026-03-30 00:30:36,Account Access,Critical,Riley Johnson,Resolved,4,2.16,Yes,No
+TKT-10376,2026-04-13 17:23:00,2026-04-13 21:24:48,Software,High,Avery Wilson,Escalated,8,4.03,Yes,Yes
+TKT-10909,2026-06-06 19:18:00,2026-06-06 22:04:12,Network,High,Casey Brown,Resolved,8,2.77,Yes,No
+TKT-11075,2026-06-20 08:20:00,2026-06-20 17:30:48,VPN,High,Casey Brown,Closed,8,9.18,No,No
+TKT-10071,2026-05-23 17:21:00,2026-05-24 00:58:48,Network,Medium,Jordan Lee,Resolved,24,7.63,Yes,No
+TKT-10622,2026-03-14 04:41:00,2026-03-14 07:59:00,Account Access,High,Parker Thomas,Resolved,8,3.3,Yes,No
+TKT-10055,2026-02-09 20:06:00,2026-02-09 23:54:36,Email,Medium,Morgan Davis,Closed,24,3.81,Yes,No
+TKT-10672,2026-02-05 22:53:00,2026-02-06 02:38:36,Account Access,Medium,Jordan Lee,Resolved,24,3.76,Yes,No
+TKT-11182,2026-01-18 01:11:00,2026-01-18 09:02:36,Account Access,Low,Avery Wilson,Resolved,48,7.86,Yes,No
+TKT-11145,2026-05-21 02:05:00,2026-05-21 08:22:24,Software,Medium,Taylor Smith,Resolved,24,6.29,Yes,No
+TKT-10676,2026-04-22 13:56:00,2026-04-23 02:17:00,VPN,Low,Jordan Lee,Resolved,48,12.35,Yes,No
+TKT-11197,2026-04-10 05:06:00,2026-04-11 03:46:12,Hardware,Medium,Parker Thomas,Resolved,24,22.67,Yes,No
+TKT-10264,2026-06-09 01:36:00,2026-06-09 04:06:36,Network,High,Riley Johnson,Resolved,8,2.51,Yes,No
+TKT-10661,2026-02-17 00:15:00,2026-02-17 02:13:12,Account Access,High,Riley Johnson,Closed,8,1.97,Yes,No
+TKT-10546,2026-01-08 17:27:00,2026-01-08 20:11:24,VPN,Low,Jordan Lee,Resolved,48,2.74,Yes,No
+TKT-10232,2026-06-07 07:55:00,2026-06-07 12:15:24,Software,High,Jordan Lee,Resolved,8,4.34,Yes,No
+TKT-10685,2026-05-15 22:24:00,2026-05-16 01:13:12,Account Access,High,Riley Johnson,Resolved,8,2.82,Yes,No
+TKT-10591,2026-03-21 05:52:00,2026-03-21 10:49:00,Account Access,Medium,Morgan Davis,Resolved,24,4.95,Yes,No
+TKT-10069,2026-06-16 22:51:00,2026-06-17 05:35:24,Account Access,High,Taylor Smith,Closed,8,6.74,Yes,No
+TKT-11181,2026-04-17 22:07:00,2026-04-18 06:32:48,Hardware,Medium,Taylor Smith,Closed,24,8.43,Yes,No
+TKT-10787,2026-05-17 20:22:00,2026-05-18 14:25:00,Network,Low,Casey Brown,Resolved,48,18.05,Yes,No
+TKT-10177,2026-01-18 08:58:00,2026-01-18 13:43:36,Software,Low,Cameron Moore,Resolved,48,4.76,Yes,No
+TKT-10711,2026-03-14 16:22:00,2026-03-14 23:17:12,Network,Low,Riley Johnson,Resolved,48,6.92,Yes,No
+TKT-11211,2026-04-15 09:29:00,2026-04-15 10:16:24,Account Access,Medium,Avery Wilson,Resolved,24,0.79,Yes,No
+TKT-10700,2026-03-18 21:06:00,2026-03-19 11:15:36,Network,Medium,Casey Brown,Resolved,24,14.16,Yes,No
+TKT-11221,2026-04-09 15:20:00,2026-04-09 16:20:36,Account Access,Critical,Morgan Davis,Resolved,4,1.01,Yes,No
+TKT-10457,2026-02-23 06:13:00,2026-02-23 21:38:48,Network,Medium,Cameron Moore,Closed,24,15.43,Yes,No
+TKT-11164,2026-01-11 07:48:00,2026-01-11 11:52:48,Software,Medium,Jordan Lee,Closed,24,4.08,Yes,No
+TKT-10634,2026-03-23 03:12:00,2026-03-23 05:28:12,Software,High,Riley Johnson,Resolved,8,2.27,Yes,No
+TKT-10962,2026-02-06 19:28:00,2026-02-07 13:56:48,Network,Low,Parker Thomas,Escalated,48,18.48,Yes,Yes
+TKT-10761,2026-01-03 14:27:00,2026-01-03 15:51:00,Email,Critical,Cameron Moore,Escalated,4,1.4,Yes,Yes
+TKT-10052,2026-04-27 04:45:00,2026-04-27 13:36:36,Network,Medium,Taylor Smith,Resolved,24,8.86,Yes,No
+TKT-10426,2026-02-05 03:08:00,2026-02-05 15:14:00,Software,Medium,,Resolved,24,12.1,Yes,No
+TKT-10904,2026-01-19 22:30:00,2026-01-20 05:24:36,Software,Low,Riley Johnson,Resolved,48,6.91,Yes,No
+TKT-10664,2026-05-22 21:41:00,2026-05-23 02:03:48,Account Access,High,Taylor Smith,Resolved,8,4.38,Yes,No
+TKT-10799,2026-03-20 16:56:00,2026-03-20 20:52:24,VPN,High,Riley Johnson,Resolved,8,3.94,Yes,No
+TKT-10486,2026-01-31 13:25:00,2026-01-31 17:48:24,Network,Medium,Riley Johnson,Closed,24,4.39,Yes,No
+TKT-10255,2026-02-08 12:56:00,2026-02-09 21:46:24,Network,Low,Parker Thomas,Closed,48,32.84,Yes,No
+TKT-10859,2026-01-06 01:21:00,2026-01-06 13:15:36,Network,Critical,Taylor Smith,Resolved,4,11.91,No,No
+TKT-10888,2026-05-30 04:37:00,2026-05-30 06:43:36,Account Access,Medium,Morgan Davis,Closed,24,2.11,Yes,No
+TKT-11015,2026-03-24 06:52:00,2026-03-24 12:41:12,Software,Medium,Cameron Moore,Resolved,24,5.82,Yes,No
+TKT-10010,2026-04-06 16:57:00,2026-04-06 20:13:12,Software,Medium,Cameron Moore,Resolved,24,3.27,Yes,No
+TKT-10018,2026-05-14 04:55:00,2026-05-14 16:43:00,Network,Low,Taylor Smith,Resolved,48,11.8,Yes,No
+TKT-10989,2026-02-13 01:29:00,2026-02-13 23:00:12,Network,Medium,Jordan Lee,Closed,24,21.52,Yes,No
+TKT-11033,2026-02-13 06:13:00,2026-02-13 16:02:12,Network,Medium,Cameron Moore,Closed,24,9.82,Yes,No
+TKT-10146,2026-05-05 19:42:00,2026-05-06 03:27:36,Email,Medium,Riley Johnson,Resolved,24,7.76,Yes,No
+TKT-10815,2026-04-14 00:11:00,2026-04-14 04:50:00,VPN,Medium,Parker Thomas,Resolved,24,4.65,Yes,No
+TKT-10603,2026-05-11 08:51:00,2026-05-11 12:25:12,VPN,Low,Parker Thomas,Closed,48,3.57,Yes,No
+TKT-11140,2026-02-07 10:13:00,2026-02-07 13:52:36,Network,Medium,Riley Johnson,Resolved,24,3.66,Yes,No
+TKT-10805,2026-01-11 07:57:00,2026-01-11 22:22:12,Software,Medium,Parker Thomas,Resolved,24,14.42,Yes,No
+TKT-10835,2026-06-03 05:44:00,2026-06-03 09:58:24,Network,High,Parker Thomas,Closed,8,4.24,Yes,No
+TKT-10345,2026-01-25 11:14:00,2026-01-26 12:27:48,Hardware,High,Morgan Davis,Resolved,8,25.23,No,No
+TKT-10351,2026-05-30 12:35:00,2026-05-31 00:27:12,Software,Medium,Parker Thomas,Closed,24,11.87,Yes,No
+TKT-10984,2026-03-25 01:56:00,2026-03-25 12:25:24,Software,Low,Riley Johnson,Resolved,48,10.49,Yes,No
+TKT-10666,2026-03-07 05:48:00,2026-03-07 06:46:48,Account Access,High,Jordan Lee,Resolved,8,0.98,Yes,No
+TKT-11165,2026-01-05 04:49:00,2026-01-05 13:36:24,Account Access,Low,Taylor Smith,Resolved,48,8.79,Yes,No
+TKT-10239,2026-04-17 12:26:00,2026-04-17 21:53:36,Network,Medium,Jordan Lee,Closed,24,9.46,Yes,No
+TKT-10639,2026-06-28 16:01:00,2026-06-28 17:42:24,Account Access,Medium,Casey Brown,Resolved,24,1.69,Yes,No
+TKT-11043,2026-05-15 21:12:00,2026-05-15 23:21:00,Account Access,Medium,Morgan Davis,Closed,24,2.15,Yes,No
+TKT-10488,2026-04-25 00:27:00,2026-04-25 06:21:00,Software,Medium,Avery Wilson,Resolved,24,5.9,Yes,No
+TKT-11180,2026-04-10 10:29:00,2026-04-10 13:24:12,Email,Critical,Casey Brown,Resolved,4,2.92,Yes,No
+TKT-11001,2026-05-05 09:57:00,2026-05-05 16:03:36,Network,Medium,Riley Johnson,Resolved,24,6.11,Yes,No
+TKT-10144,2026-04-04 05:27:00,2026-04-04 14:46:48,Email,Medium,Jordan Lee,Resolved,24,9.33,Yes,No
+TKT-10385,2026-03-24 03:16:00,2026-03-24 10:47:12,Network,High,Casey Brown,Resolved,8,7.52,Yes,No
+TKT-10774,2026-06-27 03:47:00,2026-06-27 19:03:12,Hardware,Medium,Casey Brown,Resolved,24,15.27,Yes,No
+TKT-10231,2026-01-03 04:53:00,2026-01-03 06:29:36,Account Access,High,Avery Wilson,Resolved,8,1.61,Yes,No
+TKT-10057,2026-01-23 05:51:00,2026-01-23 07:21:00,Account Access,Medium,Casey Brown,Closed,24,1.5,Yes,No
+TKT-10786,2026-02-19 09:20:00,2026-02-19 14:38:36,Account Access,High,Cameron Moore,Closed,8,5.31,Yes,No
+TKT-10614,2026-06-18 22:33:00,2026-06-19 07:20:24,Account Access,Medium,Taylor Smith,Resolved,24,8.79,Yes,No
+TKT-10669,2026-05-10 02:12:00,2026-05-10 13:21:00,Email,Low,Morgan Davis,Resolved,48,11.15,Yes,No
+TKT-10465,2026-07-01 03:39:00,2026-07-01 13:04:12,VPN,High,Morgan Davis,Closed,8,9.42,No,No
+TKT-10313,2026-02-19 06:27:00,2026-02-19 13:06:00,Account Access,High,Morgan Davis,Resolved,8,6.65,Yes,No
+TKT-11034,2026-01-20 13:52:00,2026-01-21 08:20:12,Software,Medium,Riley Johnson,Resolved,24,18.47,Yes,No
+TKT-10358,2026-01-09 01:11:00,2026-01-09 06:34:24,Account Access,High,Taylor Smith,Resolved,8,5.39,Yes,No
+TKT-11025,2026-05-31 05:43:00,2026-05-31 09:22:00,Account Access,Low,Avery Wilson,Resolved,48,3.65,Yes,No
+TKT-11073,2026-05-09 09:22:00,2026-05-09 14:16:00,VPN,Medium,Cameron Moore,Resolved,24,4.9,Yes,No
+TKT-10326,2026-03-04 04:05:00,2026-03-04 18:03:12,Hardware,Low,Parker Thomas,Escalated,48,13.97,Yes,Yes
+TKT-11210,2026-04-14 02:19:00,2026-04-14 12:49:36,Hardware,High,Cameron Moore,Resolved,8,10.51,No,No
+TKT-10845,2026-02-28 17:16:00,2026-02-28 22:48:24,Software,High,Cameron Moore,Resolved,8,5.54,Yes,No
+TKT-11109,2026-01-27 11:06:00,2026-01-27 11:36:36,Account Access,Medium,Taylor Smith,Resolved,24,0.51,Yes,No
+TKT-10762,2026-02-27 19:05:00,2026-02-27 21:03:12,Account Access,High,Jordan Lee,Closed,8,1.97,Yes,No
+TKT-11241,2026-06-28 14:38:00,2026-06-28 20:06:12,Account Access,High,Riley Johnson,Closed,8,5.47,Yes,No
+TKT-10797,2026-02-19 18:20:00,2026-02-19 21:36:48,Account Access,High,Casey Brown,Closed,8,3.28,Yes,No
+TKT-10061,2026-01-04 00:50:00,2026-01-04 07:07:24,Software,Medium,Riley Johnson,Resolved,24,6.29,Yes,No
+TKT-10328,2026-03-18 18:38:00,2026-03-19 00:33:12,VPN,Low,Morgan Davis,Resolved,48,5.92,Yes,No
+TKT-10998,2026-01-04 16:35:00,2026-01-05 06:58:24,VPN,Medium,Cameron Moore,Resolved,24,14.39,Yes,No
+TKT-10994,2026-01-24 11:07:00,2026-01-25 02:04:36,Hardware,Medium,Riley Johnson,Resolved,24,14.96,Yes,No
+TKT-11148,2026-06-26 08:50:00,2026-06-26 21:36:48,VPN,Medium,Taylor Smith,Closed,24,12.78,Yes,No
+TKT-10430,2026-01-28 01:07:00,2026-01-28 05:41:48,Network,Medium,Morgan Davis,Resolved,24,4.58,Yes,No
+TKT-10843,2026-01-20 05:12:00,2026-01-20 10:43:48,Email,High,Morgan Davis,Closed,8,5.53,Yes,No
+TKT-10677,2026-06-07 15:07:00,2026-06-07 18:44:48,Account Access,High,Cameron Moore,Resolved,8,3.63,Yes,No
+TKT-10625,2026-03-05 10:12:00,2026-03-05 13:28:12,Email,High,Parker Thomas,Resolved,8,3.27,Yes,No
+TKT-11090,2026-01-26 11:07:00,2026-01-26 16:12:24,VPN,High,Parker Thomas,Closed,8,5.09,Yes,No
+TKT-10895,2026-03-05 17:07:00,2026-03-06 01:04:36,Account Access,Low,Jordan Lee,Resolved,48,7.96,Yes,No
+TKT-10086,2026-03-16 07:30:00,2026-03-16 11:20:24,Software,Medium,Taylor Smith,Resolved,24,3.84,Yes,No
+TKT-10171,2026-05-27 14:47:00,2026-05-27 17:24:48,VPN,Low,Riley Johnson,Resolved,48,2.63,Yes,No
+TKT-10629,2026-05-08 11:02:00,2026-05-08 18:50:00,Hardware,Low,Cameron Moore,Resolved,48,7.8,Yes,No
+TKT-10461,2026-02-04 14:57:00,2026-02-06 05:06:36,Hardware,Medium,Morgan Davis,Resolved,24,38.16,No,No
+TKT-11189,2026-05-30 13:19:00,2026-05-30 17:31:00,Account Access,Medium,Morgan Davis,Resolved,24,4.2,Yes,No
+TKT-10081,2026-03-28 16:38:00,2026-03-28 20:44:00,Network,Medium,Casey Brown,Resolved,24,4.1,Yes,No
+TKT-10567,2026-05-26 23:29:00,2026-05-27 11:13:24,Network,High,Cameron Moore,Resolved,8,11.74,No,No
+TKT-10809,2026-05-07 10:29:00,2026-05-07 11:28:24,Account Access,Medium,Parker Thomas,Resolved,24,0.99,Yes,No
+TKT-10993,2026-04-24 12:33:00,2026-04-24 20:20:24,Software,Medium,,Resolved,24,7.79,Yes,No
+TKT-10479,2026-05-23 13:36:00,2026-05-23 17:24:00,VPN,High,Avery Wilson,Closed,8,3.8,Yes,No
+TKT-11227,2026-05-10 23:57:00,2026-05-11 04:17:24,Email,High,Morgan Davis,Resolved,8,4.34,Yes,No
+TKT-10694,2026-03-09 22:59:00,2026-03-10 02:31:24,Account Access,High,Taylor Smith,Resolved,8,3.54,Yes,No
+TKT-11123,2026-02-11 15:34:00,2026-02-11 18:27:24,Email,Medium,Avery Wilson,Resolved,24,2.89,Yes,No
+TKT-10963,2026-01-28 00:13:00,2026-01-28 05:59:12,Network,High,Avery Wilson,Closed,8,5.77,Yes,No
+TKT-10341,2026-02-09 09:30:00,2026-02-09 15:31:48,Hardware,High,Jordan Lee,Resolved,8,6.03,Yes,No
+TKT-10303,2026-06-29 02:26:00,2026-06-30 00:13:24,Hardware,High,Taylor Smith,Escalated,8,21.79,No,Yes
+TKT-10290,2026-06-28 18:31:00,2026-06-28 20:08:12,Software,Critical,Parker Thomas,Resolved,4,1.62,Yes,No
+TKT-10423,2026-01-03 07:49:00,2026-01-03 09:28:00,Email,Low,Cameron Moore,Resolved,48,1.65,Yes,No
+TKT-10059,2026-01-09 05:54:00,2026-01-09 12:45:36,VPN,Medium,Casey Brown,Resolved,24,6.86,Yes,No
+TKT-10126,2026-03-02 14:47:00,2026-03-03 00:15:12,VPN,medium,Parker Thomas,Resolved,24,9.47,Yes,No
+TKT-10970,2026-05-20 04:18:00,2026-05-21 06:52:12,Software,Medium,Avery Wilson,Closed,24,26.57,No,No
+TKT-11031,2026-01-02 00:55:00,2026-01-02 04:32:12,Software,Critical,Taylor Smith,Resolved,4,3.62,Yes,No
+TKT-10338,2026-03-06 03:46:00,2026-03-06 06:57:24,Network,Critical,Cameron Moore,Resolved,4,3.19,Yes,No
+TKT-10187,2026-06-26 03:05:00,2026-06-26 09:15:48,Account Access,High,Avery Wilson,Resolved,8,6.18,Yes,No
+TKT-10955,2026-03-05 18:42:00,2026-03-06 02:16:12,Network,Medium,Avery Wilson,Resolved,24,7.57,Yes,No
+TKT-10746,2026-03-28 04:33:00,2026-03-28 10:27:00,Account Access,High,Taylor Smith,Resolved,8,5.9,Yes,No
+TKT-10093,2026-01-14 20:17:00,2026-01-15 00:12:12,Account Access,Medium,Avery Wilson,Escalated,24,3.92,Yes,Yes
+TKT-11218,2026-05-29 04:10:00,2026-05-29 08:52:36,Hardware,High,Parker Thomas,Resolved,8,4.71,Yes,No
+TKT-11137,2026-02-22 22:25:00,2026-02-22 22:49:00,Account Access,Medium,Taylor Smith,Resolved,24,0.4,Yes,No
+TKT-10094,2026-05-18 13:49:00,2026-05-19 02:25:00,Hardware,Low,Riley Johnson,Escalated,48,12.6,Yes,Yes
+TKT-11240,2026-06-02 06:43:00,2026-06-02 09:26:12,VPN,High,Jordan Lee,Resolved,8,2.72,Yes,No
+TKT-10412,2026-03-29 21:03:00,2026-03-31 01:36:36,Hardware,Medium,Taylor Smith,Resolved,24,28.56,No,No
+TKT-10282,2026-05-30 03:23:00,2026-05-30 10:55:24,Network,Medium,Taylor Smith,Closed,24,7.54,Yes,No
+TKT-10236,2026-01-19 08:19:00,2026-01-19 18:50:12,Software,Low,Parker Thomas,Escalated,48,10.52,Yes,Yes
+TKT-10141,2026-03-25 18:31:00,2026-03-26 03:43:36,Email,Medium,Cameron Moore,Resolved,24,9.21,Yes,No
+TKT-11055,2026-01-01 14:44:00,2026-01-02 03:12:12,Network,Medium,Riley Johnson,Escalated,24,12.47,Yes,Yes
+TKT-10054,2026-02-17 03:55:00,2026-02-17 17:11:48,Email,Low,Avery Wilson,Resolved,48,13.28,Yes,No
+TKT-10996,2026-06-13 01:40:00,2026-06-13 02:52:00,Account Access,Critical,Casey Brown,Resolved,4,1.2,Yes,No
+TKT-10117,2026-01-02 00:56:00,2026-01-02 08:00:48,Hardware,Medium,Parker Thomas,Closed,24,7.08,Yes,No
+TKT-10158,2026-02-15 03:05:00,2026-02-15 19:35:00,Network,Critical,Cameron Moore,Closed,4,16.5,No,No
+TKT-11059,2026-01-10 04:43:00,2026-01-10 09:59:12,Account Access,High,Riley Johnson,Closed,8,5.27,Yes,No
+TKT-10620,2026-05-27 15:46:00,2026-05-28 02:41:48,Hardware,Medium,Jordan Lee,Closed,24,10.93,Yes,No
+TKT-10988,2026-06-25 17:39:00,2026-06-26 06:55:48,Network,Medium,Casey Brown,Resolved,24,13.28,Yes,No
+TKT-10362,2026-05-23 12:08:00,2026-05-24 05:35:00,Software,Low,Parker Thomas,Resolved,48,17.45,Yes,No
+TKT-10511,2026-04-26 08:56:00,2026-04-26 13:11:00,Email,Medium,Casey Brown,Resolved,24,4.25,Yes,No
+TKT-11193,2026-03-22 10:39:00,2026-03-22 17:16:12,Hardware,Medium,Cameron Moore,Resolved,24,6.62,Yes,No
+TKT-10937,2026-03-14 02:13:00,2026-03-14 06:11:48,Email,Medium,Morgan Davis,Resolved,24,3.98,Yes,No
+TKT-10356,2026-06-02 21:26:00,2026-06-03 09:44:00,Email,Low,Taylor Smith,Closed,48,12.3,Yes,No
+TKT-10847,2026-04-17 07:37:00,2026-04-17 12:59:48,Email,High,Casey Brown,Resolved,8,5.38,Yes,No
+TKT-10432,2026-06-24 02:53:00,2026-06-24 21:48:12,Network,Medium,Riley Johnson,Resolved,24,18.92,Yes,No
+TKT-11018,2026-02-09 08:18:00,2026-02-10 14:43:12,Hardware,Medium,Parker Thomas,Resolved,24,30.42,No,No
+TKT-10874,2026-05-16 00:08:00,2026-05-16 04:23:36,Email,Medium,Riley Johnson,Resolved,24,4.26,Yes,No
+TKT-11071,2026-01-04 16:09:00,2026-01-05 02:01:12,Account Access,Medium,Cameron Moore,Escalated,24,9.87,Yes,Yes
+TKT-10410,2026-06-26 20:45:00,2026-06-27 01:34:48,Hardware,Medium,Casey Brown,Resolved,24,4.83,Yes,No
+TKT-11129,2026-06-16 05:37:00,2026-06-16 12:41:48,VPN,Medium,Parker Thomas,Resolved,24,7.08,Yes,No
+TKT-10824,2026-02-06 09:34:00,2026-02-06 23:42:24,Hardware,High,Casey Brown,Escalated,8,14.14,No,Yes
+TKT-10674,2026-02-25 01:01:00,2026-02-26 06:59:12,Hardware,Low,Cameron Moore,Resolved,48,29.97,Yes,No
+TKT-10820,2026-05-20 21:28:00,2026-05-21 04:28:36,Account Access,Medium,Morgan Davis,Resolved,24,7.01,Yes,No
+TKT-10532,2026-04-21 15:03:00,2026-04-21 18:22:48,VPN,Low,Avery Wilson,Resolved,48,3.33,Yes,No
+TKT-10556,2026-02-24 04:55:00,2026-02-24 11:09:24,Network,High,Riley Johnson,Resolved,8,6.24,Yes,No
+TKT-10555,2026-01-02 23:28:00,2026-01-03 07:15:24,VPN,Medium,Taylor Smith,Closed,24,7.79,Yes,No
+TKT-10563,2026-05-11 01:58:00,2026-05-12 06:11:48,Network,Medium,Riley Johnson,Closed,24,28.23,No,No
+TKT-11068,2026-01-17 16:04:00,2026-01-17 18:19:00,Account Access,High,Casey Brown,Resolved,8,2.25,Yes,No
+TKT-10498,2026-05-18 08:27:00,2026-05-18 09:55:48,Email,Medium,Cameron Moore,Resolved,24,1.48,Yes,No
+TKT-10944,2026-04-18 02:52:00,2026-04-18 17:50:48,,Medium,Parker Thomas,Resolved,24,14.98,Yes,No
+TKT-10015,2026-03-20 14:47:00,2026-03-20 21:31:24,Account Access,Low,Riley Johnson,Resolved,48,6.74,Yes,No
+TKT-11120,2026-04-28 08:33:00,2026-04-28 08:57:00,Software,High,Parker Thomas,Closed,8,0.4,Yes,No
+TKT-10858,2026-03-04 18:50:00,2026-03-04 19:36:12,Account Access,Critical,Parker Thomas,Resolved,4,0.77,Yes,No
+TKT-10825,2026-05-17 10:07:00,2026-05-17 14:04:36,Software,Medium,Riley Johnson,Resolved,24,3.96,Yes,No
+TKT-10453,2026-05-27 20:21:00,2026-05-28 00:51:36,Network,Medium,Casey Brown,Closed,24,4.51,Yes,No
+TKT-10626,2026-01-23 16:57:00,2026-01-24 02:29:24,Software,High,Taylor Smith,Resolved,8,9.54,No,No
+TKT-11158,2026-01-15 04:43:00,2026-01-15 17:00:24,Hardware,Low,Riley Johnson,Resolved,48,12.29,Yes,No
+TKT-10910,2026-01-12 02:05:00,2026-01-12 06:23:36,Account Access,Medium,Avery Wilson,Resolved,24,-4.31,Yes,No
+TKT-10469,2026-06-07 02:12:00,2026-06-07 12:30:00,Network,Critical,Parker Thomas,Escalated,4,10.3,No,Yes
+TKT-10731,2026-06-15 04:18:00,2026-06-15 07:18:00,VPN,Low,Parker Thomas,Resolved,48,3.0,Yes,No
+TKT-10159,2026-03-14 21:28:00,2026-03-15 11:06:24,Account Access,Medium,Jordan Lee,Resolved,24,13.64,Yes,No
+TKT-11082,2026-04-14 05:32:00,2026-04-14 09:37:24,Network,High,Cameron Moore,Closed,8,4.09,Yes,No
+TKT-10502,2026-04-09 15:24:00,2026-04-09 23:24:00,Network,High,Cameron Moore,Resolved,8,8.0,Yes,No
+TKT-10215,2026-06-23 06:02:00,2026-06-23 07:11:36,Account Access,High,Cameron Moore,Resolved,8,1.16,Yes,No
+TKT-10616,2026-06-05 02:26:00,2026-06-05 18:20:00,Email,Low,Morgan Davis,Resolved,48,15.9,Yes,No
+TKT-11213,2026-02-06 06:25:00,2026-02-06 13:14:48,VPN,Medium,Jordan Lee,Escalated,24,6.83,Yes,Yes
+TKT-10097,2026-02-25 03:53:00,2026-02-25 12:04:24,Account Access,Medium,Riley Johnson,Closed,24,8.19,Yes,No
+TKT-10506,2026-05-07 07:28:00,2026-05-08 06:26:48,Software,High,Morgan Davis,Resolved,8,22.98,No,No
+TKT-10524,2026-01-13 21:10:00,2026-01-14 00:27:24,Email,Medium,Casey Brown,Resolved,24,3.29,Yes,No
+TKT-11085,2026-05-21 00:32:00,2026-05-21 09:45:12,Account Access,Low,Taylor Smith,Closed,48,9.22,Yes,No
+TKT-10068,2026-01-07 10:32:00,2026-01-07 17:29:00,Network,High,Parker Thomas,Closed,8,6.95,Yes,No
+TKT-10470,2026-03-07 00:59:00,2026-03-07 10:41:00,Account Access,Medium,Jordan Lee,Resolved,24,9.7,Yes,No
+TKT-10900,2026-04-26 08:50:00,2026-04-26 12:03:12,Network,Medium,Morgan Davis,Escalated,24,3.22,yes,Yes
+TKT-10570,2026-03-29 01:02:00,2026-03-29 08:27:48,Email,Medium,Riley Johnson,Resolved,24,7.43,Yes,No
+TKT-10216,2026-06-24 05:16:00,2026-06-24 08:08:12,Hardware,Critical,Cameron Moore,Resolved,4,2.87,Yes,No
+TKT-10053,2026-03-25 05:06:00,2026-03-25 19:24:36,VPN,Medium,Casey Brown,Resolved,24,14.31,Yes,No
+TKT-10042,2026-02-28 23:58:00,2026-03-01 03:18:24,Account Access,Medium,Riley Johnson,Closed,24,3.34,Yes,No
+TKT-10915,2026-04-08 21:47:00,2026-04-10 03:42:12,Hardware,High,Taylor Smith,Resolved,8,29.92,No,No
+TKT-10179,2026-05-21 09:04:00,2026-05-22 23:56:12,Network,High,Cameron Moore,Resolved,8,38.87,No,No
+TKT-10134,2026-01-27 18:04:00,2026-01-27 18:55:36,Email,Medium,Riley Johnson,Closed,24,0.86,Yes,No
+TKT-10925,2026-02-06 14:24:00,2026-02-06 19:27:36,VPN,High,Avery Wilson,Resolved,8,5.06,Yes,No
+TKT-10447,2026-04-30 16:50:00,2026-04-30 21:51:12,Account Access,Medium,Parker Thomas,Closed,24,5.02,Yes,No
+TKT-11119,2026-02-24 07:09:00,2026-02-24 13:18:36,Network,Low,Riley Johnson,Resolved,48,6.16,Yes,No
+TKT-10033,2026-05-09 15:39:00,2026-05-10 01:15:36,Hardware,Medium,Avery Wilson,Resolved,24,9.61,Yes,No
+TKT-10292,2026-06-21 11:38:00,2026-06-21 20:05:00,VPN,Low,Avery Wilson,Resolved,48,8.45,Yes,No
+TKT-10136,2026-05-14 21:00:00,2026-05-15 20:24:00,Network,Low,Avery Wilson,Closed,48,23.4,Yes,No
+TKT-10225,2026-01-31 14:25:00,2026-02-01 00:51:24,Account Access,High,Parker Thomas,Escalated,8,10.44,No,Yes
+TKT-11143,2026-01-30 17:18:00,2026-01-31 08:16:12,Network,Low,Cameron Moore,Closed,48,14.97,Yes,No
+TKT-11136,2026-05-15 07:58:00,2026-05-15 13:47:48,Email,Medium,Taylor Smith,Resolved,24,5.83,Yes,No
+TKT-11061,2026-05-14 02:12:00,2026-05-14 04:22:12,VPN,High,Cameron Moore,Resolved,8,2.17,Yes,No
+TKT-10353,2026-03-01 06:56:00,2026-03-01 13:07:24,Software,Medium,Taylor Smith,Escalated,24,6.19,Yes,Yes
+TKT-10883,2026-01-20 01:22:00,2026-01-20 04:40:36,Software,High,Taylor Smith,Resolved,8,3.31,Yes,No
+TKT-10245,2026-02-01 01:42:00,2026-02-01 18:31:48,Network,High,Avery Wilson,Escalated,8,16.83,No,Yes
+TKT-10931,2026-06-10 11:10:00,2026-06-11 01:09:24,Hardware,High,Riley Johnson,Resolved,8,13.99,No,No
+TKT-11010,2026-03-09 16:47:00,2026-03-09 19:54:48,Network,Critical,Jordan Lee,Resolved,4,3.13,Yes,No
+TKT-10537,2026-06-14 17:19:00,2026-06-14 23:29:48,Network,Medium,Riley Johnson,Resolved,24,6.18,Yes,No
+TKT-10605,2026-05-20 17:50:00,2026-05-21 09:57:12,VPN,Medium,Riley Johnson,Resolved,24,16.12,Yes,No
+TKT-10816,2026-05-16 18:04:00,2026-05-16 22:37:00,Account Access,Medium,Riley Johnson,Resolved,24,4.55,Yes,No
+TKT-11139,2026-03-07 22:16:00,2026-03-08 02:33:24,Account Access,Medium,Jordan Lee,Resolved,24,4.29,Yes,No
+TKT-10867,2026-05-25 20:44:00,2026-05-26 10:38:00,Network,Low,Cameron Moore,Closed,48,13.9,Yes,No
+TKT-10193,2026-03-25 02:16:00,2026-03-25 10:41:48,Account Access,Low,Jordan Lee,Resolved,48,8.43,Yes,No
+TKT-10923,2026-05-01 18:16:00,2026-05-01 18:53:48,Account Access,Critical,Jordan Lee,Resolved,4,0.63,Yes,No
+TKT-10131,2026-04-08 07:23:00,2026-04-09 13:05:00,Hardware,Medium,Parker Thomas,Resolved,24,29.7,No,No
+TKT-10243,2026-04-13 06:19:00,2026-04-13 18:59:12,Email,Low,Taylor Smith,Closed,48,12.67,Yes,No
+TKT-10948,2026-01-15 14:39:00,2026-01-16 01:13:12,Email,Medium,Taylor Smith,Resolved,24,10.57,Yes,No
+TKT-11112,2026-05-09 18:23:00,2026-05-10 17:25:24,Network,Medium,Cameron Moore,Closed,24,23.04,Yes,No
+TKT-10190,2026-03-19 09:49:00,2026-03-19 12:29:48,Software,High,Avery Wilson,Resolved,8,2.68,Yes,No
+TKT-11200,2026-06-01 19:16:00,2026-06-02 01:10:00,Software,High,Avery Wilson,Resolved,8,5.9,Yes,No
+TKT-10151,2026-01-11 01:06:00,2026-01-11 02:02:24,Network,High,Taylor Smith,Resolved,8,0.94,Yes,No
+TKT-10630,2026-04-03 03:42:00,2026-04-03 06:45:00,Software,Low,Casey Brown,Resolved,48,3.05,Yes,No
+TKT-10235,2026-05-20 09:15:00,2026-05-20 20:29:24,Email,Low,Morgan Davis,Resolved,48,11.24,Yes,No
+TKT-10964,2026-06-30 08:14:00,2026-07-01 08:24:12,Hardware,Medium,Parker Thomas,Closed,24,24.17,No,No
+TKT-10657,2026-05-13 18:30:00,2026-05-14 04:03:36,Software,Medium,Cameron Moore,Resolved,24,9.56,Yes,No
+TKT-10172,2026-03-28 05:24:00,2026-03-28 08:30:00,Software,High,Cameron Moore,Resolved,8,3.1,Yes,No
+TKT-10139,2026-01-29 15:34:00,2026-01-29 17:56:12,Account Access,Medium,Morgan Davis,Resolved,24,2.37,Yes,No
+TKT-10641,2026-04-07 18:37:00,2026-04-08 05:59:48,Network,Low,Jordan Lee,Resolved,48,11.38,Yes,No
+TKT-10860,2026-03-13 23:10:00,2026-03-14 19:52:36,Network,High,Casey Brown,Closed,8,20.71,No,No
+TKT-10220,2026-05-29 02:46:00,2026-05-29 08:23:48,Network,High,Avery Wilson,Resolved,8,5.63,Yes,No
+TKT-10125,2026-01-07 18:28:00,2026-01-08 02:30:24,Account Access,Medium,Casey Brown,Closed,24,8.04,Yes,No
+TKT-10339,2026-02-04 22:11:00,2026-02-05 10:02:36,Network,High,Casey Brown,Escalated,8,11.86,No,Yes
+TKT-10204,2026-03-27 02:56:00,2026-03-27 21:32:00,Software,High,Cameron Moore,Resolved,8,18.6,No,No
+TKT-10814,2026-02-25 12:19:00,2026-02-25 22:08:48,Hardware,Medium,Parker Thomas,Resolved,24,9.83,Yes,No
+TKT-11041,2026-01-17 21:13:00,2026-01-18 08:16:00,Network,High,Morgan Davis,Closed,8,11.05,No,No
+TKT-10281,2026-05-15 09:55:00,2026-05-15 18:43:00,Email,Low,Riley Johnson,Closed,48,8.8,Yes,No
+TKT-11002,2026-03-26 21:50:00,2026-03-27 04:46:24,Software,Low,Riley Johnson,Closed,48,6.94,Yes,No
+TKT-10357,2026-03-12 06:09:00,2026-03-12 11:33:00,Account Access,High,Taylor Smith,Escalated,8,5.4,Yes,Yes
+TKT-10849,2026-01-09 02:14:00,2026-01-09 12:52:24,Network,Medium,Parker Thomas,Resolved,24,10.64,Yes,No
+TKT-10627,2026-01-07 02:28:00,2026-01-07 07:14:48,Account Access,Medium,Avery Wilson,Resolved,24,4.78,Yes,No
+TKT-11125,2026-02-15 14:55:00,2026-02-15 18:16:36,Software,Medium,Morgan Davis,Resolved,24,3.36,Yes,No
+TKT-10005,2026-06-30 07:38:00,2026-06-30 20:22:24,Hardware,High,Parker Thomas,Closed,8,12.74,No,No
+TKT-10654,2026-01-13 02:44:00,2026-01-13 04:59:36,Software,Critical,Avery Wilson,Resolved,4,2.26,Yes,No
+TKT-11003,2026-03-15 16:16:00,2026-03-15 18:19:00,Account Access,Medium,Cameron Moore,Closed,24,2.05,Yes,No
+TKT-10800,2026-02-17 20:50:00,2026-02-17 23:47:36,VPN,Medium,Casey Brown,Resolved,24,2.96,Yes,No
+TKT-10853,2026-01-07 19:48:00,2026-01-08 07:49:12,Email,Medium,Avery Wilson,Resolved,24,12.02,Yes,No
+TKT-10932,2026-06-10 16:27:00,2026-06-11 03:55:48,Network,Low,Avery Wilson,Resolved,48,11.48,Yes,No
+TKT-10928,2026-02-26 00:59:00,2026-02-26 03:44:36,VPN,Critical,Riley Johnson,Resolved,4,2.76,Yes,No
+TKT-11192,2026-02-18 18:04:00,2026-02-18 20:15:24,Email,Critical,Jordan Lee,Closed,4,2.19,Yes,No
+TKT-10854,2026-04-18 19:46:00,2026-04-19 01:35:12,Software,Medium,Morgan Davis,Resolved,24,5.82,Yes,No
+TKT-10615,2026-02-28 09:33:00,2026-02-28 14:03:36,Email,Medium,Taylor Smith,Closed,24,4.51,Yes,No
+TKT-10795,2026-04-27 12:00:00,2026-04-27 22:34:48,Network,Medium,Morgan Davis,Resolved,24,10.58,Yes,No
+TKT-11239,2026-02-05 08:28:00,2026-02-05 16:37:36,VPN,Low,Casey Brown,Escalated,48,8.16,Yes,Yes
+TKT-11026,2026-02-10 17:01:00,2026-02-11 02:11:48,Network,High,Parker Thomas,Resolved,8,9.18,No,No
+TKT-10566,2026-01-23 14:57:00,2026-01-23 20:01:12,Software,Medium,Cameron Moore,Resolved,24,5.07,Yes,No
+TKT-11078,2026-01-28 06:05:00,2026-01-28 09:42:48,Software,Medium,Jordan Lee,Resolved,24,-3.63,Yes,No
+TKT-10258,2026-05-12 16:05:00,2026-05-12 21:25:24,Account Access,Medium,Cameron Moore,Resolved,24,5.34,Yes,No
+TKT-11100,2026-03-07 15:54:00,2026-03-07 21:31:12,Account Access,Low,Taylor Smith,Resolved,48,5.62,Yes,No
+TKT-11040,2026-02-13 14:12:00,2026-02-13 17:09:36,Email,Medium,Cameron Moore,Resolved,24,2.96,Yes,No
+TKT-10621,2026-01-20 22:51:00,2026-01-21 02:03:36,Account Access,Medium,Casey Brown,Resolved,24,3.21,Yes,No
+TKT-10819,2026-04-28 00:11:00,2026-04-28 00:44:36,Email,Critical,Casey Brown,Closed,4,0.56,Yes,No
+TKT-10154,2026-01-10 03:06:00,2026-01-10 18:20:24,Hardware,Medium,Jordan Lee,Resolved,24,15.24,Yes,No
+TKT-10577,2026-05-07 06:52:00,2026-05-07 23:42:24,Account Access,Medium,Taylor Smith,Closed,24,16.84,Yes,No
+TKT-10776,2026-01-28 05:56:00,2026-01-28 13:34:24,Account Access,Medium,Jordan Lee,Resolved,24,7.64,Yes,No
+TKT-10829,2026-01-05 03:26:00,2026-01-05 10:28:24,Account Access,High,Riley Johnson,Closed,8,7.04,Yes,No
+TKT-11020,2026-05-21 04:52:00,2026-05-21 06:02:48,Email,High,Parker Thomas,Resolved,8,1.18,Yes,No
+TKT-10709,2026-02-06 10:31:00,2026-02-06 15:35:12,VPN,Medium,Riley Johnson,Resolved,24,5.07,Yes,No
+TKT-10586,2026-05-09 03:58:00,2026-05-09 08:50:48,Software,High,Avery Wilson,Resolved,8,4.88,Yes,No
+TKT-10286,2026-06-03 11:46:00,2026-06-04 01:34:36,Network,Medium,Taylor Smith,Resolved,24,13.81,Yes,No
+TKT-10869,2026-01-02 09:42:00,2026-01-02 11:11:24,Software,Medium,Cameron Moore,Escalated,24,1.49,Yes,Yes
+TKT-10905,2026-03-24 21:14:00,2026-03-26 09:42:48,Network,Low,Parker Thomas,Resolved,48,36.48,Yes,No
+TKT-10541,2026-04-15 16:22:00,2026-04-15 19:40:36,Email,Medium,Avery Wilson,Closed,24,3.31,Yes,No
+TKT-10392,2026-05-01 23:14:00,2026-05-02 16:21:48,Software,High,Casey Brown,Resolved,8,17.13,No,No
+TKT-11042,2026-04-05 05:50:00,2026-04-05 07:56:00,VPN,High,Avery Wilson,Resolved,8,2.1,Yes,No
+TKT-11106,2026-03-16 13:24:00,2026-03-16 23:54:00,Hardware,Medium,Morgan Davis,Resolved,24,10.5,Yes,No
+TKT-10152,2026-02-13 06:58:00,2026-02-13 13:11:48,Hardware,Critical,Cameron Moore,Resolved,4,6.23,No,No
+TKT-10438,2026-03-31 11:51:00,2026-04-01 08:58:48,Network,High,Riley Johnson,Escalated,8,21.13,No,Yes
+TKT-10737,2026-06-03 14:35:00,2026-06-04 04:18:48,Hardware,Medium,Avery Wilson,Escalated,24,13.73,Yes,Yes
+TKT-10646,2026-05-11 15:08:00,2026-05-12 02:24:12,Email,Low,Avery Wilson,Resolved,48,11.27,Yes,No
+TKT-11242,2026-04-02 13:34:00,2026-04-02 16:00:24,Account Access,Low,Casey Brown,Escalated,48,2.44,Yes,Yes
+TKT-10034,2026-03-01 13:45:00,2026-03-01 22:06:00,Software,Low,Taylor Smith,Resolved,48,8.35,Yes,No
+TKT-10188,2026-03-10 22:46:00,2026-03-11 13:29:12,VPN,Medium,Casey Brown,Resolved,24,14.72,Yes,No
+TKT-11118,2026-01-28 22:44:00,2026-01-29 05:14:00,Account Access,Medium,Riley Johnson,Resolved,24,6.5,Yes,No
+TKT-10717,2026-05-14 15:22:00,2026-05-14 16:33:24,Email,Medium,Morgan Davis,Closed,24,1.19,Yes,No
+TKT-10375,2026-03-16 23:52:00,2026-03-17 03:46:36,Account Access,Low,Taylor Smith,Resolved,48,3.91,Yes,No
+TKT-11022,2026-05-24 21:44:00,2026-05-25 02:07:24,Email,Medium,Taylor Smith,Resolved,24,4.39,Yes,No
+TKT-10801,2026-04-17 04:24:00,2026-04-17 12:11:24,Account Access,Medium,Taylor Smith,Escalated,24,7.79,Yes,Yes
+TKT-10251,2026-05-14 23:25:00,2026-05-15 12:58:36,Hardware,Medium,Riley Johnson,Resolved,24,13.56,Yes,No
+TKT-11104,2026-03-22 17:25:00,2026-03-22 23:17:12,Hardware,Critical,Taylor Smith,Resolved,4,5.87,No,No
+TKT-10160,2026-05-08 15:23:00,2026-05-08 23:11:36,VPN,Medium,Casey Brown,Closed,24,7.81,Yes,No
+TKT-10959,2026-03-21 13:05:00,2026-03-21 19:16:24,VPN,Medium,Riley Johnson,Closed,24,6.19,Yes,No
+TKT-11029,2026-06-07 09:16:00,2026-06-07 11:24:24,Account Access,Medium,Morgan Davis,Resolved,24,2.14,Yes,No
+TKT-10690,2026-03-14 16:25:00,2026-03-16 15:40:00,Hardware,Medium,Morgan Davis,Resolved,24,47.25,No,No
+TKT-10687,2026-02-11 09:01:00,2026-02-11 15:53:48,Software,Low,Avery Wilson,Resolved,48,6.88,Yes,No
+TKT-10226,2026-03-18 04:25:00,2026-03-18 12:04:36,Hardware,Medium,Taylor Smith,Resolved,24,7.66,Yes,No
+TKT-11195,2026-01-21 06:52:00,2026-01-21 19:25:00,Network,High,Parker Thomas,Escalated,8,12.55,No,Yes
+TKT-10704,2026-01-30 11:35:00,2026-01-30 23:01:24,Software,Medium,Casey Brown,Closed,24,11.44,Yes,No
+TKT-10640,2026-05-04 10:07:00,2026-05-04 21:13:00,Account Access,High,Avery Wilson,Resolved,8,11.1,No,No
+TKT-11027,2026-04-18 21:05:00,2026-04-19 10:14:36,Network,Low,Parker Thomas,Closed,48,13.16,Yes,No
+TKT-10882,2026-02-08 07:33:00,2026-02-08 15:18:00,Software,High,Morgan Davis,Resolved,8,7.75,Yes,No
+TKT-10142,2026-05-15 19:44:00,2026-05-16 06:07:24,Email,High,Parker Thomas,Escalated,8,10.39,No,Yes
+TKT-11049,2026-04-16 12:16:00,2026-04-16 21:19:36,Email,Medium,Parker Thomas,Resolved,24,9.06,Yes,No
+TKT-10753,2026-03-21 21:45:00,2026-03-23 02:43:48,Network,Medium,Taylor Smith,Resolved,24,28.98,No,No
+TKT-10544,2026-05-07 18:25:00,2026-05-08 06:14:48,Network,Medium,Parker Thomas,Resolved,24,11.83,Yes,No
+TKT-11044,2026-01-15 10:29:00,2026-01-15 14:30:48,Email,Medium,Cameron Moore,Resolved,24,4.03,Yes,No
